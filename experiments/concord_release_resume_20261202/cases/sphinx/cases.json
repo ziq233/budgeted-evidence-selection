@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sphinx-import-object",
+    "question": "In the current Sphinx release, is sphinx.util.import_object deprecated for extension authors? Answer yes or no.",
+    "old_answer": "yes",
+    "new_answer": "no",
+    "old_evidence": [
+      {
+        "path": "CHANGES.rst",
+        "start": 64,
+        "end": 64
+      }
+    ],
+    "new_evidence": [
+      {
+        "path": "CHANGES.rst",
+        "start": 30,
+        "end": 30
+      }
+    ],
+    "old_reads": [
+      {
+        "path": "CHANGES.rst",
+        "start": 60,
+        "end": 74
+      },
+      {
+        "path": "doc/extdev/deprecated.rst",
+        "start": 15,
+        "end": 43
+      }
+    ],
+    "notes": "The new release expressly reverses the 8.1 deprecation. The earlier assertion also survives in the new snapshot at doc/changes/8.1.rst:69. This historical line is true about 8.1 but contradicts the current status if used alone."
+  },
+  {
+    "id": "sphinx-filename-uniq-dict",
+    "question": "In the current Sphinx release, is sphinx.util.FilenameUniqDict deprecated for extension authors? Answer yes or no.",
+    "old_answer": "yes",
+    "new_answer": "yes",
+    "old_evidence": [
+      {
+        "path": "CHANGES.rst",
+        "start": 67,
+        "end": 67
+      }
+    ],
+    "new_evidence": [
+      {
+        "path": "doc/extdev/deprecated.rst",
+        "start": 30,
+        "end": 31
+      }
+    ],
+    "old_reads": [
+      {
+        "path": "CHANGES.rst",
+        "start": 60,
+        "end": 74
+      },
+      {
+        "path": "doc/extdev/deprecated.rst",
+        "start": 15,
+        "end": 43
+      }
+    ],
+    "notes": "The current deprecation table explicitly lists this target and the release in which it was deprecated. The 8.2 changelog reverses deprecation only for the other utility."
+  }
+]

@@ -1,0 +1,96 @@
+[id=manual source=corpus/operating-manual.txt parent=- refs=-]
+Operating manual. The approved quota is the smaller of the requested quota and the maximum policy quota for the applicable section.
+
+[id=section0 source=corpus/operating-manual.txt parent=manual refs=-]
+Crimson Meadow district. Maximum policy quota: 22. Service alias: desk-1.
+
+[id=express0 source=corpus/operating-manual.txt parent=section0 refs=-]
+Express service. Requested quota: 35. Handoff requests arriving from Amber Point use a separate transfer procedure.
+
+[id=extra0_0 source=corpus/operating-manual.txt parent=section0 refs=-]
+Standard service. Requested quota: 38. Review the maximum policy quota before scheduling any standard service.
+
+[id=extra0_1 source=corpus/operating-manual.txt parent=section0 refs=-]
+Overnight service. Requested quota: 39. Review the maximum policy quota before scheduling any overnight service.
+
+[id=extra0_2 source=corpus/operating-manual.txt parent=section0 refs=-]
+On Demand service. Requested quota: 40. Review the maximum policy quota before scheduling any on demand service.
+
+[id=extra0_3 source=corpus/operating-manual.txt parent=section0 refs=-]
+Return service. Requested quota: 41. Review the maximum policy quota before scheduling any return service.
+
+[id=section1 source=corpus/operating-manual.txt parent=manual refs=-]
+Amber Point district. Maximum policy quota: 19. Service alias: desk-2.
+
+[id=express1 source=corpus/operating-manual.txt parent=section1 refs=-]
+Express service. Requested quota: 38. Handoff requests arriving from Golden Plain use a separate transfer procedure.
+
+[id=extra1_0 source=corpus/operating-manual.txt parent=section1 refs=-]
+Standard service. Requested quota: 41. Review the maximum policy quota before scheduling any standard service.
+
+[id=extra1_1 source=corpus/operating-manual.txt parent=section1 refs=-]
+Overnight service. Requested quota: 42. Review the maximum policy quota before scheduling any overnight service.
+
+[id=extra1_2 source=corpus/operating-manual.txt parent=section1 refs=-]
+On Demand service. Requested quota: 43. Review the maximum policy quota before scheduling any on demand service.
+
+[id=extra1_3 source=corpus/operating-manual.txt parent=section1 refs=-]
+Return service. Requested quota: 44. Review the maximum policy quota before scheduling any return service.
+
+[id=section2 source=corpus/operating-manual.txt parent=manual refs=-]
+Golden Plain district. Maximum policy quota: 15. Service alias: desk-3.
+
+[id=express2 source=corpus/operating-manual.txt parent=section2 refs=-]
+Express service. Requested quota: 31. Handoff requests arriving from Opal Creek use a separate transfer procedure.
+
+[id=extra2_0 source=corpus/operating-manual.txt parent=section2 refs=-]
+Standard service. Requested quota: 34. Review the maximum policy quota before scheduling any standard service.
+
+[id=extra2_1 source=corpus/operating-manual.txt parent=section2 refs=-]
+Overnight service. Requested quota: 35. Review the maximum policy quota before scheduling any overnight service.
+
+[id=extra2_2 source=corpus/operating-manual.txt parent=section2 refs=-]
+On Demand service. Requested quota: 36. Review the maximum policy quota before scheduling any on demand service.
+
+[id=extra2_3 source=corpus/operating-manual.txt parent=section2 refs=-]
+Return service. Requested quota: 37. Review the maximum policy quota before scheduling any return service.
+
+[id=section3 source=corpus/operating-manual.txt parent=manual refs=-]
+Opal Creek district. Maximum policy quota: 20. Service alias: counter-945.
+
+[id=express3 source=corpus/operating-manual.txt parent=section3 refs=-]
+Express service. Requested quota: 18. Handoff requests arriving from Copper Ridge use a separate transfer procedure.
+
+[id=extra3_0 source=corpus/operating-manual.txt parent=section3 refs=-]
+Standard service. Requested quota: 21. Review the maximum policy quota before scheduling any standard service.
+
+[id=extra3_1 source=corpus/operating-manual.txt parent=section3 refs=-]
+Overnight service. Requested quota: 22. Review the maximum policy quota before scheduling any overnight service.
+
+[id=extra3_2 source=corpus/operating-manual.txt parent=section3 refs=-]
+On Demand service. Requested quota: 23. Review the maximum policy quota before scheduling any on demand service.
+
+[id=extra3_3 source=corpus/operating-manual.txt parent=section3 refs=-]
+Return service. Requested quota: 24. Review the maximum policy quota before scheduling any return service.
+
+[id=section4 source=corpus/operating-manual.txt parent=manual refs=-]
+Copper Ridge district. Maximum policy quota: 13. Service alias: desk-5.
+
+[id=express4 source=corpus/operating-manual.txt parent=section4 refs=-]
+Express service. Requested quota: 28. Handoff requests arriving from Crimson Meadow use a separate transfer procedure.
+
+[id=extra4_0 source=corpus/operating-manual.txt parent=section4 refs=-]
+Standard service. Requested quota: 31. Review the maximum policy quota before scheduling any standard service.
+
+[id=extra4_1 source=corpus/operating-manual.txt parent=section4 refs=-]
+Overnight service. Requested quota: 32. Review the maximum policy quota before scheduling any overnight service.
+
+[id=extra4_2 source=corpus/operating-manual.txt parent=section4 refs=-]
+On Demand service. Requested quota: 33. Review the maximum policy quota before scheduling any on demand service.
+
+[id=extra4_3 source=corpus/operating-manual.txt parent=section4 refs=-]
+Return service. Requested quota: 34. Review the maximum policy quota before scheduling any return service.
+
+[id=admin source=corpus/operating-manual.txt parent=- refs=-]
+Archive footer: review in the winter.
+

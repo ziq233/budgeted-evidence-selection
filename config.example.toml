@@ -1,0 +1,17 @@
+[model]
+# 在 config.local.toml 填写。不要把真实密钥写进此示例文件。
+api_key = ""
+# 百炼北京地域的地址示例；请使用与你的 Key 对应的实际地址。
+# base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+base_url = ""
+# 例如 qwen-plus；请填写你实际有权限使用、支持工具调用的模型。
+name = ""
+enable_thinking = false
+timeout_seconds = 120
+
+[agent]
+max_rounds = 20
+command_timeout_seconds = 60
+
+[environment]
+packages = ["matplotlib"]

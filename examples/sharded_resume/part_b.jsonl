@@ -1,0 +1,5 @@
+{"request_id":"b1","service":"checkout","status":500,"duration_ms":1000}
+{"request_id":"b2","service":"catalog","status":503,"duration_ms":400}
+{"request_id":"b3","service":"shipping","status":500,"duration_ms":200}
+{"request_id":"b4","service":"auth","status":200,"duration_ms":20}
+{"request_id":"b5","service":"gateway","status":404,"duration_ms":30}

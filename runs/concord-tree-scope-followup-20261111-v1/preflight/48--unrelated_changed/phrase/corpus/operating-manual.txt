@@ -1,0 +1,96 @@
+[id=manual source=corpus/operating-manual.txt parent=- refs=-]
+Operating manual. The earliest dispatch minute is the later of the section opening and the prerequisite ready minute.
+
+[id=section0 source=corpus/operating-manual.txt parent=manual refs=-]
+Opal Creek district. Opens at minute: 31. Service alias: counter-714.
+
+[id=express0 source=corpus/operating-manual.txt parent=section0 refs=record0]
+Express service. Use record record0 for its prerequisite ready at minute. Handoff requests arriving from Ivory Shore use a separate transfer procedure.
+
+[id=extra0_0 source=corpus/operating-manual.txt parent=section0 refs=-]
+Standard service. Prerequisite ready at minute: 25. Review the opens at minute before scheduling any standard service.
+
+[id=extra0_1 source=corpus/operating-manual.txt parent=section0 refs=-]
+Overnight service. Prerequisite ready at minute: 26. Review the opens at minute before scheduling any overnight service.
+
+[id=extra0_2 source=corpus/operating-manual.txt parent=section0 refs=-]
+On Demand service. Prerequisite ready at minute: 27. Review the opens at minute before scheduling any on demand service.
+
+[id=extra0_3 source=corpus/operating-manual.txt parent=section0 refs=-]
+Return service. Prerequisite ready at minute: 28. Review the opens at minute before scheduling any return service.
+
+[id=section1 source=corpus/operating-manual.txt parent=manual refs=-]
+Ivory Shore district. Opens at minute: 33. Service alias: desk-2.
+
+[id=express1 source=corpus/operating-manual.txt parent=section1 refs=record1]
+Express service. Use record record1 for its prerequisite ready at minute. Handoff requests arriving from Jade Valley use a separate transfer procedure.
+
+[id=extra1_0 source=corpus/operating-manual.txt parent=section1 refs=-]
+Standard service. Prerequisite ready at minute: 24. Review the opens at minute before scheduling any standard service.
+
+[id=extra1_1 source=corpus/operating-manual.txt parent=section1 refs=-]
+Overnight service. Prerequisite ready at minute: 25. Review the opens at minute before scheduling any overnight service.
+
+[id=extra1_2 source=corpus/operating-manual.txt parent=section1 refs=-]
+On Demand service. Prerequisite ready at minute: 26. Review the opens at minute before scheduling any on demand service.
+
+[id=extra1_3 source=corpus/operating-manual.txt parent=section1 refs=-]
+Return service. Prerequisite ready at minute: 27. Review the opens at minute before scheduling any return service.
+
+[id=section2 source=corpus/operating-manual.txt parent=manual refs=-]
+Jade Valley district. Opens at minute: 42. Service alias: desk-3.
+
+[id=express2 source=corpus/operating-manual.txt parent=section2 refs=record2]
+Express service. Use record record2 for its prerequisite ready at minute. Handoff requests arriving from Silver Grove use a separate transfer procedure.
+
+[id=extra2_0 source=corpus/operating-manual.txt parent=section2 refs=-]
+Standard service. Prerequisite ready at minute: 20. Review the opens at minute before scheduling any standard service.
+
+[id=extra2_1 source=corpus/operating-manual.txt parent=section2 refs=-]
+Overnight service. Prerequisite ready at minute: 21. Review the opens at minute before scheduling any overnight service.
+
+[id=extra2_2 source=corpus/operating-manual.txt parent=section2 refs=-]
+On Demand service. Prerequisite ready at minute: 22. Review the opens at minute before scheduling any on demand service.
+
+[id=extra2_3 source=corpus/operating-manual.txt parent=section2 refs=-]
+Return service. Prerequisite ready at minute: 23. Review the opens at minute before scheduling any return service.
+
+[id=section3 source=corpus/operating-manual.txt parent=manual refs=-]
+Silver Grove district. Opens at minute: 35. Service alias: desk-4.
+
+[id=express3 source=corpus/operating-manual.txt parent=section3 refs=record3]
+Express service. Use record record3 for its prerequisite ready at minute. Handoff requests arriving from Cobalt Harbor use a separate transfer procedure.
+
+[id=extra3_0 source=corpus/operating-manual.txt parent=section3 refs=-]
+Standard service. Prerequisite ready at minute: 22. Review the opens at minute before scheduling any standard service.
+
+[id=extra3_1 source=corpus/operating-manual.txt parent=section3 refs=-]
+Overnight service. Prerequisite ready at minute: 23. Review the opens at minute before scheduling any overnight service.
+
+[id=extra3_2 source=corpus/operating-manual.txt parent=section3 refs=-]
+On Demand service. Prerequisite ready at minute: 24. Review the opens at minute before scheduling any on demand service.
+
+[id=extra3_3 source=corpus/operating-manual.txt parent=section3 refs=-]
+Return service. Prerequisite ready at minute: 25. Review the opens at minute before scheduling any return service.
+
+[id=section4 source=corpus/operating-manual.txt parent=manual refs=-]
+Cobalt Harbor district. Opens at minute: 29. Service alias: desk-5.
+
+[id=express4 source=corpus/operating-manual.txt parent=section4 refs=record4]
+Express service. Use record record4 for its prerequisite ready at minute. Handoff requests arriving from Opal Creek use a separate transfer procedure.
+
+[id=extra4_0 source=corpus/operating-manual.txt parent=section4 refs=-]
+Standard service. Prerequisite ready at minute: 24. Review the opens at minute before scheduling any standard service.
+
+[id=extra4_1 source=corpus/operating-manual.txt parent=section4 refs=-]
+Overnight service. Prerequisite ready at minute: 25. Review the opens at minute before scheduling any overnight service.
+
+[id=extra4_2 source=corpus/operating-manual.txt parent=section4 refs=-]
+On Demand service. Prerequisite ready at minute: 26. Review the opens at minute before scheduling any on demand service.
+
+[id=extra4_3 source=corpus/operating-manual.txt parent=section4 refs=-]
+Return service. Prerequisite ready at minute: 27. Review the opens at minute before scheduling any return service.
+
+[id=admin source=corpus/operating-manual.txt parent=- refs=-]
+Revised footer: archive in the spring.
+

@@ -1,0 +1,35 @@
+.venv-a/
+.venv-b/
+config.local.toml
+.backups/
+.agents/
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+
+# Large raw datasets, reproductions, and temp files
+reproductions/
+data/
+tmp/
+research/
+
+# Keep only the 4 run archives cited in the final paper
+runs/*
+!runs/concord-natural-reread-20261124/
+!runs/concord-closing-20261123-v2/
+!runs/concord-tree-scope-followup-20261111-v1/
+!runs/concord-equal-budget-20261202-v2/
+
+# Ignore intermediate build artifacts and old drafts
+.chart-data-*/
+.pptx-build-*/
+9.*.md
+10.*.md
+Concord近期实验汇报-精简版.html
+导师汇报*/
+
+presentation/
+
+docs/*
+!docs/Concord-等预算对照实验-20261202.md

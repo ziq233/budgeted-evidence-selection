@@ -1,0 +1,4 @@
+{"request_id":"a1","service":"auth","status":500,"duration_ms":350}
+{"request_id":"a2","service":"checkout","status":502,"duration_ms":300}
+{"request_id":"a3","service":"checkout","status":503,"duration_ms":900}
+{"request_id":"a4","service":"catalog","status":200,"duration_ms":80}

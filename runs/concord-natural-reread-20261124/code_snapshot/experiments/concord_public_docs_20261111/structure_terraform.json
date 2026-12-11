@@ -1,0 +1,90 @@
+[
+  {
+    "id": "tf-object-extra-attribute",
+    "source_project": "terraform",
+    "category": "object",
+    "question": "A Terraform input is constrained to object({name=string}). Its caller supplies {name=\"Ada\", age=37}. What happens to the extra age attribute during conversion to that object type? Reply with keep, discard, or reject only.",
+    "new": "discard",
+    "accepted": ["discard"],
+    "distractors": ["keep", "reject"],
+    "support": ["* `object(...)`:", "discarded during type conversion"],
+    "reads": [["type-constraints.md", 116, 133]]
+  },
+  {
+    "id": "tf-object-set-order",
+    "source_project": "terraform",
+    "category": "object",
+    "question": "Terraform converts a set of numbers to a list. What ordering does the type-constraints reference guarantee for the result? Reply with numeric, lexicographic, or arbitrary only.",
+    "new": "arbitrary",
+    "accepted": ["arbitrary"],
+    "distractors": ["numeric", "lexicographic"],
+    "support": ["in an arbitrary order", "guarantee any particular order"],
+    "reads": [["type-constraints.md", 189, 195]]
+  },
+  {
+    "id": "tf-list-any-empty-tuple",
+    "source_project": "terraform",
+    "category": "list_rule",
+    "question": "A Terraform module input has type list(any). The supplied tuple is [\"a\", [], \"b\"]. Does the type-constraints reference say Terraform accepts it? Reply with yes or no only.",
+    "new": "no",
+    "accepted": ["no"],
+    "distractors": ["yes"],
+    "support": ["[\"a\", [], \"b\"]", "would reject"],
+    "reads": [["type-constraints.md", 275, 289]]
+  },
+  {
+    "id": "tf-list-optional-explicit-null",
+    "source_project": "terraform",
+    "category": "list_rule",
+    "question": "A Terraform module declares an object attribute as optional(number, 127). The caller explicitly assigns null to that attribute. What value does the receiving module see? Reply with 127 or null only.",
+    "new": "127",
+    "accepted": ["127"],
+    "distractors": ["null"],
+    "support": ["substitute the default value", "explicitly sets it to `null`"],
+    "reads": [["type-constraints.md", 298, 312]]
+  },
+  {
+    "id": "tf-table-pessimistic-version",
+    "source_project": "terraform",
+    "category": "table_rule",
+    "question": "Under Terraform's version constraint operator table, which of 2.6.2, 2.6.19, and 2.7.0 satisfies ~> 2.6.3? Reply with the single version only.",
+    "new": "2.6.19",
+    "accepted": ["2.6.19"],
+    "distractors": ["2.6.2", "2.7.0"],
+    "support": ["| `~>` |", "right-most version component"],
+    "reads": [["version-constraints.md", 48, 55]]
+  },
+  {
+    "id": "tf-table-prerelease-exception",
+    "source_project": "terraform",
+    "category": "table_rule",
+    "question": "A Terraform provider is available as 1.3.0-beta. Does the version constraint >= 1.2.0 match that pre-release under the documented behavior? Reply with yes or no only.",
+    "new": "no",
+    "accepted": ["no"],
+    "distractors": ["yes"],
+    "support": ["does not match pre-release versions"],
+    "reads": [["version-constraints.md", 50, 55], ["version-constraints.md", 77, 80]]
+  },
+  {
+    "id": "tf-lookup-version-separator",
+    "source_project": "terraform",
+    "category": "lookup",
+    "question": "What punctuation separates multiple conditions inside one Terraform version constraint string? Give the English name only.",
+    "new": "comma",
+    "accepted": ["comma", ","],
+    "distractors": [],
+    "support": ["conditions separated by commas"],
+    "reads": [["version-constraints.md", 25, 30]]
+  },
+  {
+    "id": "tf-lookup-boolean-keyword",
+    "source_project": "terraform",
+    "category": "lookup",
+    "question": "What primitive Terraform type keyword denotes true and false values? Give only the keyword.",
+    "new": "bool",
+    "accepted": ["bool"],
+    "distractors": [],
+    "support": ["`bool`: either `true` or `false`"],
+    "reads": [["type-constraints.md", 39, 48]]
+  }
+]

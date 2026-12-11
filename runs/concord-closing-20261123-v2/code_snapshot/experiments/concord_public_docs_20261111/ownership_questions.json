@@ -1,0 +1,487 @@
+[
+  {
+    "id": "cargo-release-units",
+    "source_project": "cargo",
+    "category": "object",
+    "question": "In Cargo’s built-in release profile, what is the default codegen-units value? Give only the requested value.",
+    "new": "16",
+    "accepted": [
+      "16"
+    ],
+    "distractors": [
+      "256"
+    ],
+    "reads": [
+      [
+        "profiles.md",
+        415,
+        436
+      ],
+      [
+        "profiles.md",
+        449,
+        471
+      ]
+    ],
+    "support": [
+      "[profile.release]",
+      "codegen-units = 16"
+    ]
+  },
+  {
+    "id": "cargo-http-speed",
+    "source_project": "cargo",
+    "category": "object",
+    "question": "In the Cargo configuration reference, what is the documented default of the minimum transfer speed setting http.low-speed-limit, in bytes per second? Give only the requested value.",
+    "new": "10",
+    "accepted": [
+      "10"
+    ],
+    "distractors": [
+      "30"
+    ],
+    "reads": [
+      [
+        "config.md",
+        858,
+        863
+      ],
+      [
+        "config.md",
+        905,
+        913
+      ]
+    ],
+    "support": [
+      "`http.low-speed-limit`",
+      "* Default: 10"
+    ]
+  },
+  {
+    "id": "cargo-bench-units",
+    "source_project": "cargo",
+    "category": "rule",
+    "question": "Using the Cargo Book, a project runs cargo bench with no profile overrides. What codegen-units value does the built-in bench profile get? Give only the requested value.",
+    "new": "16",
+    "accepted": [
+      "16"
+    ],
+    "distractors": [
+      "256"
+    ],
+    "reads": [
+      [
+        "profiles.md",
+        420,
+        436
+      ],
+      [
+        "profiles.md",
+        455,
+        471
+      ],
+      [
+        "profiles.md",
+        484,
+        493
+      ]
+    ],
+    "support": [
+      "[profile.bench]",
+      "inherits = \"release\"",
+      "codegen-units = 16"
+    ]
+  },
+  {
+    "id": "cargo-workspace-config",
+    "source_project": "cargo",
+    "category": "rule",
+    "question": "A workspace root .cargo/config.toml sets net.retry to 4. One member has its own .cargo/config.toml with net.retry set to 9. There are no other overrides. When Cargo is invoked from the workspace root, what retry count applies? Give only the requested value.",
+    "new": "4",
+    "accepted": [
+      "4"
+    ],
+    "distractors": [
+      "9"
+    ],
+    "reads": [
+      [
+        "config.md",
+        24,
+        40
+      ]
+    ],
+    "support": [
+      "Cargo does not read config",
+      "if it is invoked from the workspace root"
+    ]
+  },
+  {
+    "id": "cargo-retry",
+    "source_project": "cargo",
+    "category": "lookup",
+    "question": "What integer does the Cargo configuration reference list as the default of net.retry? Give only the requested value.",
+    "new": "3",
+    "accepted": [
+      "3"
+    ],
+    "distractors": [],
+    "reads": [
+      [
+        "config.md",
+        977,
+        982
+      ]
+    ],
+    "support": [
+      "`net.retry`",
+      "* Default: 3"
+    ]
+  },
+  {
+    "id": "cargo-target-dir",
+    "source_project": "cargo",
+    "category": "lookup",
+    "question": "What bare directory name is the default for Cargo build.target-dir? Give only the requested value.",
+    "new": "target",
+    "accepted": [
+      "target"
+    ],
+    "distractors": [],
+    "reads": [
+      [
+        "config.md",
+        573,
+        579
+      ]
+    ],
+    "support": [
+      "`build.target-dir`",
+      "* Default: `\"target\"`"
+    ]
+  },
+  {
+    "id": "compose-build-network",
+    "source_project": "compose",
+    "category": "object",
+    "question": "Does Docker Compose document service:db as a valid value for the build.network setting used by RUN instructions? Answer yes or no. Give only the requested value.",
+    "new": "no",
+    "accepted": [
+      "no"
+    ],
+    "distractors": [
+      "yes"
+    ],
+    "reads": [
+      [
+        "services.md",
+        1335,
+        1345
+      ],
+      [
+        "build.md",
+        349,
+        355
+      ]
+    ],
+    "support": [
+      "`service:{name}`",
+      "The value is a mode (`default`, `none`, or `host`)"
+    ]
+  },
+  {
+    "id": "compose-gateway",
+    "source_project": "compose",
+    "category": "object",
+    "question": "In a Compose service’s long networks syntax, which key chooses the default gateway when the networks have different values for that key? Give only the requested value.",
+    "new": "gw_priority",
+    "accepted": [
+      "gw_priority"
+    ],
+    "distractors": [
+      "priority"
+    ],
+    "reads": [
+      [
+        "services.md",
+        1582,
+        1589
+      ],
+      [
+        "services.md",
+        1607,
+        1617
+      ]
+    ],
+    "support": [
+      "The network with the highest `gw_priority`",
+      "`priority` does not affect which network"
+    ]
+  },
+  {
+    "id": "compose-external-internal",
+    "source_project": "compose",
+    "category": "rule",
+    "question": "A Compose network declaration sets both external: true and internal: true, along with a name. The named network already exists. Does the Compose reference say this declaration is valid? Answer yes or no. Give only the requested value.",
+    "new": "no",
+    "accepted": [
+      "no"
+    ],
+    "distractors": [
+      "yes"
+    ],
+    "reads": [
+      [
+        "networks.md",
+        166,
+        175
+      ],
+      [
+        "networks.md",
+        224,
+        227
+      ]
+    ],
+    "support": [
+      "All other attributes apart from name",
+      "`internal`, when set to `true`"
+    ]
+  },
+  {
+    "id": "compose-pull-latest",
+    "source_project": "compose",
+    "category": "rule",
+    "question": "A Compose service uses pull_policy: missing and image nginx:latest. A cached copy exists. Does the documented behavior still pull the image? Answer yes or no. Give only the requested value.",
+    "new": "yes",
+    "accepted": [
+      "yes"
+    ],
+    "distractors": [
+      "no"
+    ],
+    "reads": [
+      [
+        "services.md",
+        1910,
+        1923
+      ]
+    ],
+    "support": [
+      "`missing`: Compose pulls",
+      "The `latest` tag is always pulled"
+    ]
+  },
+  {
+    "id": "compose-stop-grace",
+    "source_project": "compose",
+    "category": "lookup",
+    "question": "How many seconds is the default Compose stop_grace_period before SIGKILL? Give the integer. Give only the requested value.",
+    "new": "10",
+    "accepted": [
+      "10"
+    ],
+    "distractors": [],
+    "reads": [
+      [
+        "services.md",
+        2083,
+        2095
+      ]
+    ],
+    "support": [
+      "Default value is 10 seconds"
+    ]
+  },
+  {
+    "id": "compose-build-context",
+    "source_project": "compose",
+    "category": "lookup",
+    "question": "What literal path does the Docker Compose build reference give for context when it is not set explicitly? Give only the requested value.",
+    "new": ".",
+    "accepted": [
+      "."
+    ],
+    "distractors": [],
+    "reads": [
+      [
+        "build.md",
+        220,
+        225
+      ],
+      [
+        "build.md",
+        233,
+        239
+      ]
+    ],
+    "support": [
+      "`context` defaults to project directory"
+    ]
+  },
+  {
+    "id": "uv-tool-storage",
+    "source_project": "uv",
+    "category": "object",
+    "question": "Which uv environment variable overrides the installation directory for packages installed as tools by uv tool install? Give the environment variable name. Give only the requested value.",
+    "new": "uv_tool_dir",
+    "accepted": [
+      "uv_tool_dir"
+    ],
+    "distractors": [
+      "uv_tool_bin_dir",
+      "uv_python_install_dir"
+    ],
+    "reads": [
+      [
+        "storage.md",
+        122,
+        132
+      ],
+      [
+        "storage.md",
+        148,
+        168
+      ]
+    ],
+    "support": [
+      "`UV_TOOL_DIR`",
+      "`UV_TOOL_BIN_DIR`"
+    ]
+  },
+  {
+    "id": "uv-system-config-dir",
+    "source_project": "uv",
+    "category": "object",
+    "question": "In uv’s storage reference, what is the first system-level configuration directory listed for Windows? Give the literal path including the percent-delimited variable. Give only the requested value.",
+    "new": "%programdata%\\uv",
+    "accepted": [
+      "%programdata%\\uv"
+    ],
+    "distractors": [
+      "%appdata%\\uv",
+      "%localappdata%\\uv\\cache"
+    ],
+    "reads": [
+      [
+        "storage.md",
+        59,
+        85
+      ]
+    ],
+    "support": [
+      "User-level configuration",
+      "System-level configuration",
+      "%PROGRAMDATA%\\uv"
+    ]
+  },
+  {
+    "id": "uv-explicit-index",
+    "source_project": "uv",
+    "category": "rule",
+    "question": "A uv index is marked both default = true and explicit = true. Can uv use this index for a package that is not explicitly pinned to it? Answer yes or no. Give only the requested value.",
+    "new": "no",
+    "accepted": [
+      "no"
+    ],
+    "distractors": [
+      "yes"
+    ],
+    "reads": [
+      [
+        "indexes.md",
+        21,
+        37
+      ],
+      [
+        "indexes.md",
+        92,
+        94
+      ],
+      [
+        "indexes.md",
+        106,
+        112
+      ]
+    ],
+    "support": [
+      "If an index is marked as both `default = true` and `explicit = true`",
+      "only usable via `tool.uv.sources`"
+    ]
+  },
+  {
+    "id": "uv-tool-config",
+    "source_project": "uv",
+    "category": "rule",
+    "question": "When running uv tool install inside a project directory with its own uv.toml, does uv read this project-local configuration for the tool command? Answer yes or no. Give only the requested value.",
+    "new": "no",
+    "accepted": [
+      "no"
+    ],
+    "distractors": [
+      "yes"
+    ],
+    "reads": [
+      [
+        "configuration-files.md",
+        3,
+        16
+      ],
+      [
+        "configuration-files.md",
+        39,
+        44
+      ]
+    ],
+    "support": [
+      "For `tool` commands",
+      "files will be ignored"
+    ]
+  },
+  {
+    "id": "uv-venv",
+    "source_project": "uv",
+    "category": "lookup",
+    "question": "What directory name including its leading dot does uv use by default for a project virtual environment, with no preview feature or override enabled? Give only the requested value.",
+    "new": ".venv",
+    "accepted": [
+      ".venv"
+    ],
+    "distractors": [],
+    "reads": [
+      [
+        "storage.md",
+        187,
+        193
+      ]
+    ],
+    "support": [
+      "created in `.venv`"
+    ]
+  },
+  {
+    "id": "uv-index-strategy",
+    "source_project": "uv",
+    "category": "lookup",
+    "question": "What is uv’s documented default index-strategy setting? Give the setting literal. Give only the requested value.",
+    "new": "first-index",
+    "accepted": [
+      "first-index"
+    ],
+    "distractors": [],
+    "reads": [
+      [
+        "indexes.md",
+        114,
+        117
+      ],
+      [
+        "indexes.md",
+        127,
+        135
+      ]
+    ],
+    "support": [
+      "`first-index` (default)"
+    ]
+  }
+]

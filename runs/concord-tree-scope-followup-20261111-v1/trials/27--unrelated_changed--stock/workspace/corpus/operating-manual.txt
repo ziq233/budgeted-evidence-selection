@@ -1,0 +1,96 @@
+[id=manual source=corpus/operating-manual.txt parent=- refs=-]
+Operating manual. The total charge is the base amount plus the handling fee for the applicable section.
+
+[id=section0 source=corpus/operating-manual.txt parent=manual refs=-]
+Records for Violet Pass desk. Handling fee: 20. Service alias: counter-468.
+
+[id=express0 source=corpus/operating-manual.txt parent=section0 refs=record0]
+Express service. Use record record0 for its base amount. Handoff requests arriving from Silver Grove use a separate transfer procedure.
+
+[id=extra0_0 source=corpus/operating-manual.txt parent=section0 refs=-]
+Standard service. Base amount: 34. Review the handling fee before scheduling any standard service.
+
+[id=extra0_1 source=corpus/operating-manual.txt parent=section0 refs=-]
+Overnight service. Base amount: 35. Review the handling fee before scheduling any overnight service.
+
+[id=extra0_2 source=corpus/operating-manual.txt parent=section0 refs=-]
+On Demand service. Base amount: 36. Review the handling fee before scheduling any on demand service.
+
+[id=extra0_3 source=corpus/operating-manual.txt parent=section0 refs=-]
+Return service. Base amount: 37. Review the handling fee before scheduling any return service.
+
+[id=section1 source=corpus/operating-manual.txt parent=manual refs=-]
+Records for Silver Grove desk. Handling fee: 18. Service alias: desk-2.
+
+[id=express1 source=corpus/operating-manual.txt parent=section1 refs=record1]
+Express service. Use record record1 for its base amount. Handoff requests arriving from Amber Point use a separate transfer procedure.
+
+[id=extra1_0 source=corpus/operating-manual.txt parent=section1 refs=-]
+Standard service. Base amount: 41. Review the handling fee before scheduling any standard service.
+
+[id=extra1_1 source=corpus/operating-manual.txt parent=section1 refs=-]
+Overnight service. Base amount: 42. Review the handling fee before scheduling any overnight service.
+
+[id=extra1_2 source=corpus/operating-manual.txt parent=section1 refs=-]
+On Demand service. Base amount: 43. Review the handling fee before scheduling any on demand service.
+
+[id=extra1_3 source=corpus/operating-manual.txt parent=section1 refs=-]
+Return service. Base amount: 44. Review the handling fee before scheduling any return service.
+
+[id=section2 source=corpus/operating-manual.txt parent=manual refs=-]
+Records for Amber Point desk. Handling fee: 13. Service alias: desk-3.
+
+[id=express2 source=corpus/operating-manual.txt parent=section2 refs=record2]
+Express service. Use record record2 for its base amount. Handoff requests arriving from Opal Creek use a separate transfer procedure.
+
+[id=extra2_0 source=corpus/operating-manual.txt parent=section2 refs=-]
+Standard service. Base amount: 38. Review the handling fee before scheduling any standard service.
+
+[id=extra2_1 source=corpus/operating-manual.txt parent=section2 refs=-]
+Overnight service. Base amount: 39. Review the handling fee before scheduling any overnight service.
+
+[id=extra2_2 source=corpus/operating-manual.txt parent=section2 refs=-]
+On Demand service. Base amount: 40. Review the handling fee before scheduling any on demand service.
+
+[id=extra2_3 source=corpus/operating-manual.txt parent=section2 refs=-]
+Return service. Base amount: 41. Review the handling fee before scheduling any return service.
+
+[id=section3 source=corpus/operating-manual.txt parent=manual refs=-]
+Records for Opal Creek desk. Handling fee: 13. Service alias: desk-4.
+
+[id=express3 source=corpus/operating-manual.txt parent=section3 refs=record3]
+Express service. Use record record3 for its base amount. Handoff requests arriving from Golden Plain use a separate transfer procedure.
+
+[id=extra3_0 source=corpus/operating-manual.txt parent=section3 refs=-]
+Standard service. Base amount: 40. Review the handling fee before scheduling any standard service.
+
+[id=extra3_1 source=corpus/operating-manual.txt parent=section3 refs=-]
+Overnight service. Base amount: 41. Review the handling fee before scheduling any overnight service.
+
+[id=extra3_2 source=corpus/operating-manual.txt parent=section3 refs=-]
+On Demand service. Base amount: 42. Review the handling fee before scheduling any on demand service.
+
+[id=extra3_3 source=corpus/operating-manual.txt parent=section3 refs=-]
+Return service. Base amount: 43. Review the handling fee before scheduling any return service.
+
+[id=section4 source=corpus/operating-manual.txt parent=manual refs=-]
+Records for Golden Plain desk. Handling fee: 24. Service alias: desk-5.
+
+[id=express4 source=corpus/operating-manual.txt parent=section4 refs=record4]
+Express service. Use record record4 for its base amount. Handoff requests arriving from Violet Pass use a separate transfer procedure.
+
+[id=extra4_0 source=corpus/operating-manual.txt parent=section4 refs=-]
+Standard service. Base amount: 29. Review the handling fee before scheduling any standard service.
+
+[id=extra4_1 source=corpus/operating-manual.txt parent=section4 refs=-]
+Overnight service. Base amount: 30. Review the handling fee before scheduling any overnight service.
+
+[id=extra4_2 source=corpus/operating-manual.txt parent=section4 refs=-]
+On Demand service. Base amount: 31. Review the handling fee before scheduling any on demand service.
+
+[id=extra4_3 source=corpus/operating-manual.txt parent=section4 refs=-]
+Return service. Base amount: 32. Review the handling fee before scheduling any return service.
+
+[id=admin source=corpus/operating-manual.txt parent=- refs=-]
+Revised footer: archive in the spring.
+

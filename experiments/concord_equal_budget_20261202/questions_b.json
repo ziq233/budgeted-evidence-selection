@@ -1,0 +1,236 @@
+[
+  {
+    "id": "node-delay-and-abort",
+    "project": "node",
+    "source": "runs/concord-list-units-20261111-sources/node/timers.md",
+    "question": "For a callback-based setInterval in Node.js, above what integer delay does the runtime replace the delay with one millisecond? When an AbortController cancels a promisified setTimeout in Node.js, what error name does the rejection carry? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "2147483647",
+        "aliases": [
+          "2,147,483,647"
+        ],
+        "spans": [
+          [
+            246,
+            247
+          ]
+        ],
+        "heading": "`setInterval(callback[, delay[, ...args]])`"
+      },
+      {
+        "answer": "AbortError",
+        "aliases": [],
+        "spans": [
+          [
+            293,
+            295
+          ],
+          [
+            341,
+            344
+          ],
+          [
+            357,
+            360
+          ]
+        ],
+        "heading": "Cancelling timers"
+      }
+    ]
+  },
+  {
+    "id": "node-yield-and-requeue",
+    "project": "node",
+    "source": "runs/concord-list-units-20261111-sources/node/timers.md",
+    "question": "Which bare method name in timersPromises does the Node.js guide equate with calling scheduler.yield() without arguments? If a Node.js setImmediate callback queues a second immediate, does that second callback first run in the same or the next event loop iteration? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "setImmediate",
+        "aliases": [
+          "setImmediate()",
+          "timersPromises.setImmediate",
+          "timersPromises.setImmediate()"
+        ],
+        "spans": [
+          [
+            600,
+            601
+          ]
+        ],
+        "heading": "`timersPromises.scheduler.yield()`"
+      },
+      {
+        "answer": "next",
+        "aliases": [
+          "next iteration",
+          "next event loop iteration",
+          "the next event loop iteration",
+          "the next iteration",
+          "the next"
+        ],
+        "spans": [
+          [
+            217,
+            219
+          ]
+        ],
+        "heading": "`setImmediate(callback[, ...args])`"
+      }
+    ]
+  },
+  {
+    "id": "typescript-adapter-and-return",
+    "project": "typescript",
+    "source": "runs/concord-benefit-20261111-sources/typescript/typescript-5.6.md",
+    "question": "Which qualified static method does TypeScript 5.6 show for adapting an existing Iterable to use iterator helpers? In TypeScript 5.6, which type does BuiltinIteratorReturn resolve to when strictBuiltinIteratorReturn is enabled? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "Iterator.from",
+        "aliases": [
+          "Iterator.from()"
+        ],
+        "spans": [
+          [
+            179,
+            179
+          ],
+          [
+            182,
+            182
+          ]
+        ],
+        "heading": "Iterator Helper Methods"
+      },
+      {
+        "answer": "undefined",
+        "aliases": [],
+        "spans": [
+          [
+            300,
+            300
+          ]
+        ],
+        "heading": "Strict Builtin Iterator Checks (and `--strictBuiltinIteratorReturn`)"
+      }
+    ]
+  },
+  {
+    "id": "typescript-editor-preference-and-latency",
+    "project": "typescript",
+    "source": "runs/concord-benefit-20261111-sources/typescript/typescript-5.6.md",
+    "question": "Which full Visual Studio Code preference key applies auto-import specifier exclusion regexes to JavaScript? In the TypeScript 5.6 benchmark on checker.ts, how many milliseconds did the first region-based diagnostics response take? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "javascript.preferences.autoImportSpecifierExcludeRegexes",
+        "aliases": [],
+        "spans": [
+          [
+            559,
+            559
+          ]
+        ],
+        "heading": "Exclude Patterns for Auto-Imports"
+      },
+      {
+        "answer": "143",
+        "aliases": [
+          "143ms",
+          "143 ms",
+          "143 milliseconds"
+        ],
+        "spans": [
+          [
+            469,
+            470
+          ]
+        ],
+        "heading": "Region-Prioritized Diagnostics in Editors"
+      }
+    ]
+  },
+  {
+    "id": "vitest-file-and-serializer",
+    "project": "vitest",
+    "source": "runs/concord-preserve-response-20261113-sources/part-a/vitest/snapshot.md",
+    "question": "Which matcher name does Vitest use to compare a value with a snapshot file at a path supplied by the test? Which Vitest configuration key registers custom snapshot serializers implicitly? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "toMatchFileSnapshot",
+        "aliases": [
+          "toMatchFileSnapshot()"
+        ],
+        "spans": [
+          [
+            86,
+            86
+          ],
+          [
+            93,
+            93
+          ]
+        ],
+        "heading": "File Snapshots"
+      },
+      {
+        "answer": "snapshotSerializers",
+        "aliases": [
+          "test.snapshotSerializers"
+        ],
+        "spans": [
+          [
+            138,
+            138
+          ],
+          [
+            164,
+            165
+          ]
+        ],
+        "heading": "Custom Serializer"
+      }
+    ]
+  },
+  {
+    "id": "vitest-message-and-image",
+    "project": "vitest",
+    "source": "runs/concord-preserve-response-20261113-sources/part-a/vitest/snapshot.md",
+    "question": "Which single character does Vitest use to separate a custom message in a snapshot key? Which npm package does the Vitest guide install as a development dependency to take image snapshots? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": ">",
+        "aliases": [
+          "chevron",
+          "greater-than sign",
+          "greater than sign"
+        ],
+        "spans": [
+          [
+            257,
+            257
+          ],
+          [
+            259,
+            259
+          ],
+          [
+            275,
+            277
+          ]
+        ],
+        "heading": "3. Chevron `>` is used as a separator instead of colon `:` for custom messages"
+      },
+      {
+        "answer": "jest-image-snapshot",
+        "aliases": [],
+        "spans": [
+          [
+            104,
+            104
+          ]
+        ],
+        "heading": "Image Snapshots"
+      }
+    ]
+  }
+]

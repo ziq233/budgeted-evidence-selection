@@ -1,0 +1,96 @@
+[id=manual source=corpus/operating-manual.txt parent=- refs=-]
+Operating manual. The total charge is the base amount plus the handling fee for the applicable section.
+
+[id=section0 source=corpus/operating-manual.txt parent=manual refs=-]
+Amber Point district. Handling fee: 23. Service alias: desk-1.
+
+[id=express0 source=corpus/operating-manual.txt parent=section0 refs=-]
+Express service. Base amount: 26.
+
+[id=extra0_0 source=corpus/operating-manual.txt parent=section0 refs=-]
+Standard service. Base amount: 29. Review the handling fee before scheduling any standard service.
+
+[id=extra0_1 source=corpus/operating-manual.txt parent=section0 refs=-]
+Overnight service. Base amount: 30. Review the handling fee before scheduling any overnight service.
+
+[id=extra0_2 source=corpus/operating-manual.txt parent=section0 refs=-]
+On Demand service. Base amount: 31. Review the handling fee before scheduling any on demand service.
+
+[id=extra0_3 source=corpus/operating-manual.txt parent=section0 refs=-]
+Return service. Base amount: 32. Review the handling fee before scheduling any return service.
+
+[id=section1 source=corpus/operating-manual.txt parent=manual refs=-]
+Crimson Meadow district. Handling fee: 20. Service alias: desk-2.
+
+[id=express1 source=corpus/operating-manual.txt parent=section1 refs=-]
+Express service. Base amount: 40.
+
+[id=extra1_0 source=corpus/operating-manual.txt parent=section1 refs=-]
+Standard service. Base amount: 43. Review the handling fee before scheduling any standard service.
+
+[id=extra1_1 source=corpus/operating-manual.txt parent=section1 refs=-]
+Overnight service. Base amount: 44. Review the handling fee before scheduling any overnight service.
+
+[id=extra1_2 source=corpus/operating-manual.txt parent=section1 refs=-]
+On Demand service. Base amount: 45. Review the handling fee before scheduling any on demand service.
+
+[id=extra1_3 source=corpus/operating-manual.txt parent=section1 refs=-]
+Return service. Base amount: 46. Review the handling fee before scheduling any return service.
+
+[id=section2 source=corpus/operating-manual.txt parent=manual refs=-]
+Jade Valley district. Handling fee: 12. Service alias: counter-883.
+
+[id=express2 source=corpus/operating-manual.txt parent=section2 refs=-]
+Express service. Base amount: 42.
+
+[id=extra2_0 source=corpus/operating-manual.txt parent=section2 refs=-]
+Standard service. Base amount: 45. Review the handling fee before scheduling any standard service.
+
+[id=extra2_1 source=corpus/operating-manual.txt parent=section2 refs=-]
+Overnight service. Base amount: 46. Review the handling fee before scheduling any overnight service.
+
+[id=extra2_2 source=corpus/operating-manual.txt parent=section2 refs=-]
+On Demand service. Base amount: 47. Review the handling fee before scheduling any on demand service.
+
+[id=extra2_3 source=corpus/operating-manual.txt parent=section2 refs=-]
+Return service. Base amount: 48. Review the handling fee before scheduling any return service.
+
+[id=section3 source=corpus/operating-manual.txt parent=manual refs=-]
+Copper Ridge district. Handling fee: 21. Service alias: desk-4.
+
+[id=express3 source=corpus/operating-manual.txt parent=section3 refs=-]
+Express service. Base amount: 29.
+
+[id=extra3_0 source=corpus/operating-manual.txt parent=section3 refs=-]
+Standard service. Base amount: 32. Review the handling fee before scheduling any standard service.
+
+[id=extra3_1 source=corpus/operating-manual.txt parent=section3 refs=-]
+Overnight service. Base amount: 33. Review the handling fee before scheduling any overnight service.
+
+[id=extra3_2 source=corpus/operating-manual.txt parent=section3 refs=-]
+On Demand service. Base amount: 34. Review the handling fee before scheduling any on demand service.
+
+[id=extra3_3 source=corpus/operating-manual.txt parent=section3 refs=-]
+Return service. Base amount: 35. Review the handling fee before scheduling any return service.
+
+[id=section4 source=corpus/operating-manual.txt parent=manual refs=-]
+Silver Grove district. Handling fee: 15. Service alias: desk-5.
+
+[id=express4 source=corpus/operating-manual.txt parent=section4 refs=-]
+Express service. Base amount: 39.
+
+[id=extra4_0 source=corpus/operating-manual.txt parent=section4 refs=-]
+Standard service. Base amount: 42. Review the handling fee before scheduling any standard service.
+
+[id=extra4_1 source=corpus/operating-manual.txt parent=section4 refs=-]
+Overnight service. Base amount: 43. Review the handling fee before scheduling any overnight service.
+
+[id=extra4_2 source=corpus/operating-manual.txt parent=section4 refs=-]
+On Demand service. Base amount: 44. Review the handling fee before scheduling any on demand service.
+
+[id=extra4_3 source=corpus/operating-manual.txt parent=section4 refs=-]
+Return service. Base amount: 45. Review the handling fee before scheduling any return service.
+
+[id=admin source=corpus/operating-manual.txt parent=- refs=-]
+Revised footer: archive in the spring.
+

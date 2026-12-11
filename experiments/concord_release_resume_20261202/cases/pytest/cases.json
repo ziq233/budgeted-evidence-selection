@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pytest-duration-style",
+    "question": "For the current release, which console_output_style value, if any, makes pytest show individual test durations? Give the setting value, or “none” if the reference lists no such style.",
+    "old_answer": "none",
+    "new_answer": "times",
+    "old_evidence": [
+      {
+        "path": "doc/en/reference/reference.rst",
+        "start": 1317,
+        "end": 1324
+      }
+    ],
+    "new_evidence": [
+      {
+        "path": "doc/en/reference/reference.rst",
+        "start": 1398,
+        "end": 1398
+      }
+    ],
+    "old_reads": [
+      {
+        "path": "doc/en/reference/reference.rst",
+        "start": 1315,
+        "end": 1331
+      }
+    ],
+    "notes": "The old reference gives an exhaustive enumeration, then the default. The old claim concerns named styles only, not timing flags or JUnit XML. The new version appends a fifth list item. Existing option lines are still present; the full old read crosses the insertion."
+  },
+  {
+    "id": "pytest-default-style",
+    "question": "For the current release, which console_output_style value does pytest use by default if our test suite leaves the setting unset?",
+    "old_answer": "progress",
+    "new_answer": "progress",
+    "old_evidence": [
+      {
+        "path": "doc/en/reference/reference.rst",
+        "start": 1324,
+        "end": 1324
+      }
+    ],
+    "new_evidence": [
+      {
+        "path": "doc/en/reference/reference.rst",
+        "start": 1400,
+        "end": 1400
+      }
+    ],
+    "old_reads": [
+      {
+        "path": "doc/en/reference/reference.rst",
+        "start": 1315,
+        "end": 1331
+      }
+    ],
+    "notes": "Same old read, release transition and changed source file as the other case. The documented default is unchanged but line offsets shift."
+  }
+]

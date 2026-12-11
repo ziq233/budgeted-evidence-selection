@@ -1,0 +1,60 @@
+{
+  "project": "Node.js",
+  "repository": "https://github.com/nodejs/node",
+  "scope": "One complete CommonJS modules API document; adjacent stable releases on the Node 22.x LTS line. Questions and ranges hand-authored before replay.",
+  "adjacency": {
+    "source": "https://nodejs.org/download/release/index.json",
+    "adjacent_rows_on_22_x": [
+      {
+        "version": "v22.13.0",
+        "date": "2025-01-06",
+        "lts": "Jod"
+      },
+      {
+        "version": "v22.12.0",
+        "date": "2024-12-02",
+        "lts": "Jod"
+      },
+      {
+        "version": "v22.11.0",
+        "date": "2024-10-29",
+        "lts": "Jod"
+      },
+      {
+        "version": "v22.10.0",
+        "date": "2024-10-16",
+        "lts": false
+      }
+    ]
+  },
+  "releases": {
+    "old": {
+      "tag": "v22.11.0",
+      "tag_object": "cfbb0faa6ab9c7d307049df0fb15387a9c2348cc",
+      "commit": "4e0f2773ff9465148a654dd0a2c1668104c20fec",
+      "release_notes": "https://nodejs.org/en/blog/release/v22.11.0",
+      "files": [
+        {
+          "path": "doc/api/modules.md",
+          "bytes": 38886,
+          "sha256": "70fee2a237fa00522642f11cd6e6dc64cf8ff54647c43ac8a2237e176f74e0a3",
+          "url": "https://raw.githubusercontent.com/nodejs/node/4e0f2773ff9465148a654dd0a2c1668104c20fec/doc/api/modules.md"
+        }
+      ]
+    },
+    "new": {
+      "tag": "v22.12.0",
+      "tag_object": "36f9916c1415d1d468c75854ed20f6b794350376",
+      "commit": "ccba1a1cc89fa57ef231ec74cf78baaf5e477621",
+      "release_notes": "https://nodejs.org/en/blog/release/v22.12.0",
+      "files": [
+        {
+          "path": "doc/api/modules.md",
+          "bytes": 41091,
+          "sha256": "ec47dd2ccf75d5a118f00857ea87eecca2a62adff1aa002afa44e0863513a202",
+          "url": "https://raw.githubusercontent.com/nodejs/node/ccba1a1cc89fa57ef231ec74cf78baaf5e477621/doc/api/modules.md"
+        }
+      ]
+    }
+  }
+}

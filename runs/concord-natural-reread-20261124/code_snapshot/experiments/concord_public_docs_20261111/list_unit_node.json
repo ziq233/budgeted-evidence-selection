@@ -1,0 +1,72 @@
+[
+  {
+    "id": "node-pipeline-transform-end",
+    "source_project": "node",
+    "category": "list_rule",
+    "question": "A Node.js stream/promises pipeline connects a source through an intermediate Transform to a final Writable. With end set to false, does the pipeline still end the Transform when the source ends? Reply yes or no only.",
+    "new": "yes",
+    "accepted": ["yes"],
+    "distractors": ["no"],
+    "support": ["`end` {boolean} End the destination stream when the source stream ends.", "Transform streams are always ended, even if this value is `false`."],
+    "reads": [["stream.md", 97, 102]],
+    "probe": ["stream.md", 93, 99]
+  },
+  {
+    "id": "node-map-buffer-default",
+    "source_project": "node",
+    "category": "list_rule",
+    "question": "In Node.js readable.map(fn, { concurrency: 4 }), what numeric highWaterMark does the API default to when that option is omitted? Give only the integer.",
+    "new": "7",
+    "accepted": ["7"],
+    "distractors": ["1", "4", "8", "16"],
+    "support": ["`highWaterMark` {number} how many items to buffer while waiting for user", "consumption of the mapped items. **Default:** `concurrency * 2 - 1`."],
+    "reads": [["stream.md", 2215, 2222]],
+    "probe": ["stream.md", 2210, 2218]
+  },
+  {
+    "id": "node-transform-buffer-parameter",
+    "source_project": "node",
+    "category": "list_rule",
+    "question": "When Node.js invokes a custom transform._transform for a Buffer chunk, which parameter receives the special string 'buffer'? Give only the parameter name.",
+    "new": "encoding",
+    "accepted": ["encoding"],
+    "distractors": ["chunk", "callback"],
+    "support": ["`encoding` {string} If the chunk is a string, then this is the", "value `'buffer'`. Ignore it in that case."],
+    "reads": [["stream.md", 4805, 4817]],
+    "probe": ["stream.md", 4813, 4819]
+  },
+  {
+    "id": "node-promises-interval-cancel-option",
+    "source_project": "node",
+    "category": "list_rule",
+    "question": "Which options property of Node.js timersPromises.setInterval takes an AbortSignal to cancel the scheduled timeout between operations? Give only the property name.",
+    "new": "signal",
+    "accepted": ["signal"],
+    "distractors": ["ref", "delay"],
+    "support": ["`signal` {AbortSignal} An optional `AbortSignal` that can be used to", "cancel the scheduled `Timeout` between operations."],
+    "reads": [["timers.md", 513, 519]],
+    "probe": ["timers.md", 519, 527]
+  },
+  {
+    "id": "node-legacy-timeout-close-replacement",
+    "source_project": "node",
+    "category": "lookup",
+    "question": "Which Node.js function does the Timers reference recommend in place of the legacy timeout.close()? Give only the function name without parentheses.",
+    "new": "cleartimeout",
+    "accepted": ["cleartimeout", "cleartimeout()"],
+    "distractors": [],
+    "support": ["Legacy: Use [`clearTimeout()`][] instead."],
+    "reads": [["timers.md", 92, 102]]
+  },
+  {
+    "id": "node-timers-promises-module",
+    "source_project": "node",
+    "category": "lookup",
+    "question": "What module specifier does the Node.js Timers reference show for loading the promise-based timer API? Give only the specifier.",
+    "new": "node:timers/promises",
+    "accepted": ["node:timers/promises"],
+    "distractors": [],
+    "support": ["`require('node:timers/promises')`."],
+    "reads": [["timers.md", 410, 412]]
+  }
+]

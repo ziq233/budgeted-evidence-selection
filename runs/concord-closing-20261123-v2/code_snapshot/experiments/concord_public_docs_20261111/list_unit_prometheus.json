@@ -1,0 +1,72 @@
+[
+  {
+    "id": "prometheus-native-quantile-above-buckets",
+    "source_project": "prometheus",
+    "category": "list_rule",
+    "question": "In PromQL, a native histogram has standard exponential buckets and some NaN observations. If the requested quantile falls above every existing exponential bucket, what value does histogram_quantile return? Answer only NaN or +Inf.",
+    "new": "nan",
+    "accepted": ["nan"],
+    "distractors": ["+inf", "inf", "+infinity"],
+    "support": ["observations and the quantile falls above all of the existing exponential", "buckets, `NaN` is returned"],
+    "reads": [["functions.md", 414, 423]],
+    "probe": ["functions.md", 418, 422]
+  },
+  {
+    "id": "prometheus-over-time-mixed-sample-annotation",
+    "source_project": "prometheus",
+    "category": "list_rule",
+    "question": "A single PromQL series has both float samples and native histogram samples in the range passed to sum_over_time. What level of annotation flags the removal of its result? Answer only info, warn, or error.",
+    "new": "warn",
+    "accepted": ["warn", "warning", "warn-level", "warn level"],
+    "distractors": ["info", "info-level", "error"],
+    "support": ["`avg_over_time()` and `sum_over_time()` act on histogram samples", "contains a mix of float samples and histogram samples within the range", "removal is flagged by a warn-level annotation"],
+    "reads": [["functions.md", 1014, 1027]],
+    "probe": ["functions.md", 1017, 1021]
+  },
+  {
+    "id": "prometheus-consul-empty-service-list",
+    "source_project": "prometheus",
+    "category": "list_rule",
+    "question": "In Prometheus Consul service discovery, which API lists candidate services when the services configuration list is empty? Answer only catalog or health.",
+    "new": "catalog",
+    "accepted": ["catalog", "catalog api", "the catalog api"],
+    "distractors": ["health", "health api", "the health api"],
+    "support": ["The [Catalog API](https://developer.hashicorp.com/consul/api-docs/catalog) to list services", "used when `services` is empty"],
+    "reads": [["configuration.md", 1568, 1576]],
+    "probe": ["configuration.md", 1574, 1577]
+  },
+  {
+    "id": "prometheus-rabbitmq-missing-node-address-label",
+    "source_project": "prometheus",
+    "category": "list_rule",
+    "question": "In Prometheus Amazon MQ service discovery for a RabbitMQ CLUSTER_MULTI_AZ broker, which meta label is absent because the API has no per-node IP address? Answer only the label name.",
+    "new": "__meta_mq_broker_instance_ip_address",
+    "accepted": ["__meta_mq_broker_instance_ip_address"],
+    "distractors": [],
+    "support": ["`SINGLE_INSTANCE` and `CLUSTER_MULTI_AZ` (RabbitMQ) brokers", "`__meta_mq_broker_instance_ip_address` is absent"],
+    "reads": [["configuration.md", 1342, 1355]],
+    "probe": ["configuration.md", 1348, 1353]
+  },
+  {
+    "id": "prometheus-round-default-step",
+    "source_project": "prometheus",
+    "category": "lookup",
+    "question": "What is the documented default value of the to_nearest argument to PromQL round? Answer only the number.",
+    "new": "1",
+    "accepted": ["1", "1.0"],
+    "distractors": ["0"],
+    "support": ["round(v instant-vector, to_nearest=1 scalar)"],
+    "reads": [["functions.md", 868, 872]]
+  },
+  {
+    "id": "prometheus-default-evaluation-interval",
+    "source_project": "prometheus",
+    "category": "lookup",
+    "question": "What default duration is documented for Prometheus global evaluation_interval? Give only the duration in Prometheus configuration syntax.",
+    "new": "1m",
+    "accepted": ["1m", "60s"],
+    "distractors": ["15s", "30s"],
+    "support": ["evaluation_interval: <duration> | default = 1m"],
+    "reads": [["configuration.md", 71, 77]]
+  }
+]

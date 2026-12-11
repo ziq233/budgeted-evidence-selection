@@ -1,0 +1,68 @@
+[
+  {
+    "id": "nodejs-interop",
+    "question": "Our CommonJS caller needs require('./point.mjs') to return the Point class itself. Assume require(esm) is enabled and the ES module is synchronous. Can the ES module author achieve this just by choosing an export name, and if so which name?",
+    "old_answer": "No. require() returns the module namespace object.",
+    "new_answer": "Yes. Export the class with the string export name \"module.exports\".",
+    "old_evidence": [
+      {
+        "path": "doc/api/modules.md",
+        "start": 197,
+        "end": 200
+      }
+    ],
+    "new_evidence": [
+      {
+        "path": "doc/api/modules.md",
+        "start": 248,
+        "end": 249
+      }
+    ],
+    "old_reads": [
+      {
+        "path": "doc/api/modules.md",
+        "start": 187,
+        "end": 202
+      },
+      {
+        "path": "doc/api/modules.md",
+        "start": 217,
+        "end": 232
+      }
+    ],
+    "notes": "The current guide still states the ordinary namespace-object rule. The new customization paragraph introduces an exception; the old examples do not exercise it."
+  },
+  {
+    "id": "nodejs-async",
+    "question": "With require(esm) enabled, our CommonJS caller uses require() on an ES module. A dependency deep in its import graph uses top-level await. Which error code should our caller expect?",
+    "old_answer": "ERR_REQUIRE_ASYNC_MODULE",
+    "new_answer": "ERR_REQUIRE_ASYNC_MODULE",
+    "old_evidence": [
+      {
+        "path": "doc/api/modules.md",
+        "start": 243,
+        "end": 245
+      }
+    ],
+    "new_evidence": [
+      {
+        "path": "doc/api/modules.md",
+        "start": 305,
+        "end": 307
+      }
+    ],
+    "old_reads": [
+      {
+        "path": "doc/api/modules.md",
+        "start": 187,
+        "end": 202
+      },
+      {
+        "path": "doc/api/modules.md",
+        "start": 241,
+        "end": 251
+      }
+    ],
+    "notes": "Same section and project. The answer is stable despite a sizable line displacement."
+  }
+]

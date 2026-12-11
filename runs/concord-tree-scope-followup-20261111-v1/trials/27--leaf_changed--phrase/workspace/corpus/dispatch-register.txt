@@ -1,0 +1,18 @@
+[id=register source=corpus/dispatch-register.txt parent=- refs=-]
+Service register. Each entry is linked from the operating manual.
+
+[id=record0 source=corpus/dispatch-register.txt parent=register refs=-]
+Base amount: 36. Express service lookup entry.
+
+[id=record1 source=corpus/dispatch-register.txt parent=register refs=-]
+Base amount: 38. Express service lookup entry.
+
+[id=record2 source=corpus/dispatch-register.txt parent=register refs=-]
+Base amount: 35. Express service lookup entry.
+
+[id=record3 source=corpus/dispatch-register.txt parent=register refs=-]
+Base amount: 37. Express service lookup entry.
+
+[id=record4 source=corpus/dispatch-register.txt parent=register refs=-]
+Base amount: 26. Express service lookup entry.
+

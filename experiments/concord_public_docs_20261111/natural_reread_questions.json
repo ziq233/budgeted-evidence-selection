@@ -1,0 +1,62 @@
+[
+  {
+    "id":"astro-redirect-output","project":"astro","category":"near","main":"routing.mdx",
+    "question":"For a configured Astro redirect, what is its default HTTP status code on a host that supports redirect rules? For a plain HTML build, what two-word HTML technique does Astro use instead? Reply number|technique, in lowercase.",
+    "answer":"301|meta refresh","facts":[["The status code is `301` by default."],["Astro will output HTML files with the [meta refresh]"]]
+  },
+  {
+    "id":"astro-rewrite-failures","project":"astro","category":"adjacent","main":"routing.mdx",
+    "question":"An Astro rewrite target exists but throws at runtime in production. What HTTP code is returned? If the target URL does not exist at all, what HTTP code is returned? Reply code|code.",
+    "answer":"500|404","facts":[["return a 500 status code in production."],["If the URL does not exist in your project, a 404 status code will be returned."]]
+  },
+  {
+    "id":"docusaurus-draft-controls","project":"docusaurus","category":"near","main":"versioning.mdx",
+    "question":"Which docs plugin option in Docusaurus determines whether the current draft is included? Which option chooses the release treated as the latest version at the default docs route? Reply option|option.",
+    "answer":"includeCurrentVersion|lastVersion","facts":[["`includeCurrentVersion`: Include the current version"],["`lastVersion`: Sets which version"]]
+  },
+  {
+    "id":"docusaurus-version-list-order","project":"docusaurus","category":"adjacent","main":"versioning.mdx",
+    "question":"Which JSON file at the Docusaurus site root lists the available docs versions? Which entry goes first, newest or oldest? Reply filename|newest or filename|oldest.",
+    "answer":"versions.json|newest","facts":[["The `versions.json` file is a list of version names","versions.json        # file to indicate what versions are available"],["ordered from newest to oldest"]]
+  },
+  {
+    "id":"hugo-glob-scope","project":"hugo","category":"near","main":"page-resources.md",
+    "question":"For Hugo page resource metadata, are src glob paths relative to the page bundle or the site root? Is matching case-sensitive? Reply bundle or root, followed by |yes or |no.",
+    "answer":"bundle|no","facts":[["relative to the page bundle. Matching is case-insensitive."],["Matching is case-insensitive."]]
+  },
+  {
+    "id":"hugo-resource-counters","project":"hugo","category":"adjacent","main":"page-resources.md",
+    "question":"In Hugo resource metadata, what is the starting number of a :counter? Does a src pattern share one counter between name and title? Reply number|yes or number|no.",
+    "answer":"1|no","facts":[["each starting at 1"],["its own `:counter` for `name` and its own `:counter` for `title`"]]
+  },
+  {
+    "id":"pandas-category-validity","project":"pandas","category":"near","main":"categorical.rst",
+    "question":"When defining categories explicitly for a pandas CategoricalDtype, can the list contain duplicate labels? Can it contain a missing value as a category? Reply yes or no for each, separated by |.",
+    "answer":"no|no","facts":[["a sequence of unique values and no missing values","Categories must be unique"],["a sequence of unique values and no missing values","Missing values should **not** be included in the Categorical's"]]
+  },
+  {
+    "id":"pandas-missing-code","project":"pandas","category":"adjacent","main":"categorical.rst",
+    "question":"A pandas categorical contains a missing observation. What integer does its codes array use for that observation? Return just the signed integer.",
+    "answer":"-1","facts":[["a code of ``-1``"]]
+  },
+  {
+    "id":"polars-null-and-nan","project":"polars","category":"near","main":"data-types-and-structures.md",
+    "question":"What lowercase literal represents missing values across all Polars types? For floating-point NaNs, does Polars guarantee that a sort preserves their payloads? Reply literal|yes or literal|no.",
+    "answer":"null|no","facts":[["All types support missing values represented by the special value `null`."],["a positive `NaN` without payload"]]
+  },
+  {
+    "id":"polars-frame-inspection","project":"polars","category":"adjacent","main":"data-types-and-structures.md",
+    "question":"In Polars, how many rows does head show by default? Which Python dataframe inspection method displays one line per column, making wide frames easier to inspect? Reply number|bare-method-name.",
+    "answer":"5|glimpse","facts":[["By default, you get the first 5 rows"],["The function `glimpse` is another function that shows the values of the first few rows of a\ndataframe, but formats the output differently from `head`. Here, each line of the output corresponds\nto a single column"]]
+  },
+  {
+    "id":"typer-argument-conventions","project":"typer","category":"near","main":"optional.md",
+    "question":"In Typer, is an ordinary CLI option required by default? Is an ordinary positional CLI argument required by default? Reply yes or no for each in that order, separated by |.",
+    "answer":"no|yes","facts":[["* *CLI options* are **optional**"],["* *CLI arguments* are **required**"]]
+  },
+  {
+    "id":"typer-command-decorators","project":"typer","category":"adjacent","main":"index.md",
+    "question":"Does Typer's command decorator replace the original Python function with a different object? Does Click's command decorator do so? Reply yes or no for each, separated by |.",
+    "answer":"no|yes","facts":[["Typer doesn't modify that function itself"],["it actually modifies the function underneath and replaces it with an object"]]
+  }
+]

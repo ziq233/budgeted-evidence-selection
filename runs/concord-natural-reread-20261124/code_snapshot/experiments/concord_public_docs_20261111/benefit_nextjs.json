@@ -1,0 +1,83 @@
+[
+  {
+    "id": "nextjs-route-and-request-revalidate",
+    "source_project": "nextjs",
+    "category": "core",
+    "question": "A production App Router page uses the previous caching model with Cache Components disabled. Replace its segment export `revalidate = 60 * 10` with a valid numeric literal that keeps the intended default. In the same route, two fetches for the same URL explicitly specify `next.revalidate` of 450 and 900 seconds. What literal should the segment export use, and what interval does the documented same-URL rule choose for the two fetches? Answer exactly `segment-seconds|fetch-seconds`, using only the two numbers and separator.",
+    "new": "600|450",
+    "accepted": ["600|450"],
+    "distractors": ["600|600", "600|900"],
+    "support": [
+      "`revalidate = 600` is valid, but `revalidate = 60 * 10` is not",
+      "If two fetch requests with the same URL in the same route have different `revalidate` values, the lower value will be used."
+    ],
+    "reads": [["caching-without-cache-components.md", null, null], ["fetch.md", null, null]]
+  },
+  {
+    "id": "nextjs-rewritten-route-handler-cache",
+    "source_project": "nextjs",
+    "category": "core",
+    "question": "A rewrite maps the public URL `/public-inventory` to a GET Route Handler at `/api/inventory`. The handler fetches upstream data with `cache: 'force-cache'`. For the maintenance playbook, which literal path should be passed to `revalidatePath` to invalidate data accessed by this handler, and would an upstream HTTP 201 response be stored in the fetch cache on a miss? Answer exactly `path|yes` or `path|no`, substituting the literal path.",
+    "new": "/api/inventory|no",
+    "accepted": ["/api/inventory|no"],
+    "distractors": ["/public-inventory|no", "/api/inventory|yes"],
+    "support": [
+      "you must pass the **destination** path (the actual route file location), not the source path",
+      "Only responses with a `200` HTTP status code are stored."
+    ],
+    "reads": [["revalidatePath.md", null, null], ["fetch.md", null, null]]
+  },
+  {
+    "id": "nextjs-shared-tag-invalidation",
+    "source_project": "nextjs",
+    "category": "core",
+    "question": "Inventory data is consumed by two App Router pages. An on-demand invalidation should mark the inventory data stale across all pages that use its tag. The same change introduces a validator that caps the number of tag items allowed on each fetch. What is the API name for that invalidation and what is the documented maximum number of tag items per fetch? Answer with just `api-name|integer`.",
+    "new": "revalidatetag|128",
+    "accepted": ["revalidatetag|128"],
+    "distractors": ["revalidatetag|256", "updatetag|128", "revalidatepath|128"],
+    "support": [
+      "the max tag items is 128",
+      "Marks data with specific tags as **stale**. Applies across all pages that use those tags"
+    ],
+    "reads": [["fetch.md", null, null], ["revalidatePath.md", null, null]]
+  },
+  {
+    "id": "nextjs-segment-precedence-and-layout-invalidation",
+    "source_project": "nextjs",
+    "category": "core",
+    "question": "An App Router route uses the previous caching model with Cache Components disabled. A parent layout sets `fetchCache = 'only-cache'` and its child page sets `fetchCache = 'force-cache'`. Determine which policy takes precedence. Then choose the `revalidatePath` type to invalidate a layout's dynamic route pattern, its nested layouts, and all pages beneath them. Answer with only `fetchCache-value|type`.",
+    "new": "force-cache|layout",
+    "accepted": ["force-cache|layout"],
+    "distractors": ["only-cache|layout", "force-cache|page"],
+    "support": [
+      "If both the `'only-cache'` and `'force-cache'` are provided, then `'force-cache'` wins.",
+      "all nested layouts beneath it, and all pages beneath them"
+    ],
+    "reads": [["caching-without-cache-components.md", null, null], ["revalidatePath.md", null, null]]
+  },
+  {
+    "id": "nextjs-force-static-maintenance-handler",
+    "source_project": "nextjs",
+    "category": "adjacent",
+    "question": "With Cache Components disabled, a production App Router page exports `dynamic = 'force-static'`. A maintenance Route Handler calls `revalidatePath` for that page. Does the page render see empty cookie values or the request's cookies, and does that maintenance call revalidate immediately or on the next visit? Use exactly `empty` or `request-cookies` for the first field and `immediate` or `next-visit` for the second, separated by `|`.",
+    "new": "empty|next-visit",
+    "accepted": ["empty|next-visit"],
+    "distractors": ["request-cookies|next-visit", "empty|immediate"],
+    "support": [
+      "and [`useSearchParams()`](/docs/app/api-reference/functions/use-search-params) to return empty values",
+      "The revalidation is done on the next visit to the specified path."
+    ],
+    "reads": [["caching-without-cache-components.md", 78, 105], ["caching-without-cache-components.md", 165, 193], ["revalidatePath.md", 9, 31]]
+  },
+  {
+    "id": "nextjs-revalidate-path-length",
+    "source_project": "nextjs",
+    "category": "control",
+    "question": "What is the documented maximum length in characters for the `path` parameter of `revalidatePath`? Answer with only the integer.",
+    "new": "1024",
+    "accepted": ["1024"],
+    "distractors": ["256", "2048"],
+    "support": ["Must not exceed 1024 characters."],
+    "reads": [["revalidatePath.md", 22, 31]]
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "project": "Sphinx",
+  "repository": "https://github.com/sphinx-doc/sphinx",
+  "source_scope": "The current root release notes, the extension-author deprecation reference, and the 8.1 archived changelog if present. Complete upstream files are copied byte for byte. This is a task-scoped documentation corpus.",
+  "release_order": {
+    "index": "https://pypi.org/pypi/Sphinx/json",
+    "ordering": "Chronological first upload of any artifact for each PyPI version; all releases in inclusive interval. Only numeric non-prerelease versions count as stable for this window.",
+    "inclusive_window": [
+      {
+        "version": "8.1.3",
+        "first_upload_utc": "2024-10-13T20:27:10.448453Z",
+        "url": "https://pypi.org/project/Sphinx/8.1.3/",
+        "all_artifacts_yanked": false
+      },
+      {
+        "version": "8.2.0rc1",
+        "first_upload_utc": "2025-02-16T05:42:04.311543Z",
+        "url": "https://pypi.org/project/Sphinx/8.2.0rc1/",
+        "all_artifacts_yanked": false
+      },
+      {
+        "version": "8.2.0rc2",
+        "first_upload_utc": "2025-02-18T00:39:38.145748Z",
+        "url": "https://pypi.org/project/Sphinx/8.2.0rc2/",
+        "all_artifacts_yanked": false
+      },
+      {
+        "version": "8.2.0",
+        "first_upload_utc": "2025-02-18T19:53:01.758138Z",
+        "url": "https://pypi.org/project/Sphinx/8.2.0/",
+        "all_artifacts_yanked": false
+      }
+    ]
+  },
+  "versions": {
+    "old": {
+      "tag": "v8.1.3",
+      "annotated_tag_object": "60e69baf14c25cc8e0a9041f108800a5eebf2fb5",
+      "commit": "a1510de4777eaa2e569435f95b05f6f3293d7035",
+      "release_notes_url": "https://github.com/sphinx-doc/sphinx/blob/a1510de4777eaa2e569435f95b05f6f3293d7035/CHANGES.rst",
+      "tag_ref_url": "https://api.github.com/repos/sphinx-doc/sphinx/git/ref/tags/v8.1.3",
+      "tree_url": "https://api.github.com/repos/sphinx-doc/sphinx/git/trees/a1510de4777eaa2e569435f95b05f6f3293d7035?recursive=1",
+      "tree_sha": "a1510de4777eaa2e569435f95b05f6f3293d7035",
+      "files": {
+        "CHANGES.rst": {
+          "bytes": 8488,
+          "sha256": "d3d4a20c2e471e58ac7198a6ac64c728a8126643b47512e9085066f4977903a5",
+          "git_blob": "120a2c0c00fa40b67379e682d9766b812895c32d",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/a1510de4777eaa2e569435f95b05f6f3293d7035/CHANGES.rst"
+        },
+        "doc/extdev/deprecated.rst": {
+          "bytes": 42622,
+          "sha256": "348a46ec28ab56a8aa020ad19598d873bac05046ff114daa35a0125580505ca1",
+          "git_blob": "f4d8f6a7f088bf2f89abd04cbceb15a07cf77844",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/a1510de4777eaa2e569435f95b05f6f3293d7035/doc/extdev/deprecated.rst"
+        }
+      },
+      "attribution_files": {
+        "LICENSE.rst": {
+          "bytes": 1476,
+          "sha256": "b8bd9eb4bf4925a0cb788aacd479bb64daa8e00b2830eff75a2173bdcdb3baed",
+          "git_blob": "79c6aee4bc9db4a1264d5f9061f22880d97719f5",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/a1510de4777eaa2e569435f95b05f6f3293d7035/LICENSE.rst"
+        },
+        "AUTHORS.rst": {
+          "bytes": 4139,
+          "sha256": "35df39650baddf0430973afc4b87d2e4677e937800b4591c9c546f7368f01f96",
+          "git_blob": "5c463beed8e7fb628d2ec7a1840caf716905c89c",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/a1510de4777eaa2e569435f95b05f6f3293d7035/AUTHORS.rst"
+        }
+      }
+    },
+    "new": {
+      "tag": "v8.2.0",
+      "annotated_tag_object": "dfb581b1f44bfa7469a0fe852b4c49915d6130c1",
+      "commit": "78bb5a18436d4d5def5134063f31078b2d39c939",
+      "release_notes_url": "https://github.com/sphinx-doc/sphinx/blob/78bb5a18436d4d5def5134063f31078b2d39c939/CHANGES.rst",
+      "tag_ref_url": "https://api.github.com/repos/sphinx-doc/sphinx/git/ref/tags/v8.2.0",
+      "tree_url": "https://api.github.com/repos/sphinx-doc/sphinx/git/trees/78bb5a18436d4d5def5134063f31078b2d39c939?recursive=1",
+      "tree_sha": "78bb5a18436d4d5def5134063f31078b2d39c939",
+      "files": {
+        "CHANGES.rst": {
+          "bytes": 7432,
+          "sha256": "81bbe9846671b22e08389c0c3ddad4cba22e42272c50a9778d2a1c4cf5907914",
+          "git_blob": "bef08b2bb1192cd4362333330300b0c80acab2e4",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/78bb5a18436d4d5def5134063f31078b2d39c939/CHANGES.rst"
+        },
+        "doc/extdev/deprecated.rst": {
+          "bytes": 42633,
+          "sha256": "15443b05a0c16e91b1b10e8765a5e4b09cc89edee5dd472221199a24418da2d6",
+          "git_blob": "ad05b054d99b0fd7561db308ccc217d0140d31e8",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/78bb5a18436d4d5def5134063f31078b2d39c939/doc/extdev/deprecated.rst"
+        },
+        "doc/changes/8.1.rst": {
+          "bytes": 8523,
+          "sha256": "fe3e70b5f8ea2220a5110912e1faadc0298a8228f916f5f8672aa8cf906af6bd",
+          "git_blob": "3a2c8cc28bbb591f30e6d690e75a471dcca389f3",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/78bb5a18436d4d5def5134063f31078b2d39c939/doc/changes/8.1.rst"
+        }
+      },
+      "attribution_files": {
+        "LICENSE.rst": {
+          "bytes": 1476,
+          "sha256": "64c96919bbaf3a13baa0f10e418cc1fc88768ce1b9c07f5b7bf49f0fb23db106",
+          "git_blob": "de3688cd2c63325d5819b33c03e7462f48aee816",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/78bb5a18436d4d5def5134063f31078b2d39c939/LICENSE.rst"
+        },
+        "AUTHORS.rst": {
+          "bytes": 5118,
+          "sha256": "fbca60b9d00e2bf77f52be06cda266c7144440cc7c0037c3fb2c72cd1e49c4bb",
+          "git_blob": "5c0f9bb988242dca9a074572666aa4d3d49a2172",
+          "source": "https://github.com/sphinx-doc/sphinx/blob/78bb5a18436d4d5def5134063f31078b2d39c939/AUTHORS.rst"
+        }
+      }
+    }
+  },
+  "notes": "The new tree adds doc/changes/8.1.rst, which preserves the earlier release note text and competes with the reversal in the root changelog. Both earlier PEP 440 release candidates are excluded by the stable-release definition. Raw source trees and corpus file hashes are verified via GitHub Git Trees API, with an independent PyPI release ordering."
+}

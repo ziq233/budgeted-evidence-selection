@@ -1,0 +1,84 @@
+[
+  {
+    "id": "ts-composite-and-best-effort-build",
+    "source_project": "typescript",
+    "category": "core",
+    "question": "In TypeScript 5.6, an application declares a project reference to a library. Which compilerOptions setting must the referenced library enable? During a default tsc -b run, does a build error in the library still allow a best-effort build of the application to proceed? Answer setting|yes or setting|no, with no explanation.",
+    "new": "composite|yes",
+    "accepted": ["composite|yes"],
+    "distractors": ["composite|no", "incremental|yes", "declaration|yes"],
+    "support": [
+      "Referenced projects must have the new [`composite`](/tsconfig#composite) setting enabled.",
+      "As of TypeScript 5.6, `--build` mode will continue to build projects even if there are intermediate errors in dependencies."
+    ],
+    "reads": [["project-references.md", null, null], ["typescript-5.6.md", null, null]]
+  },
+  {
+    "id": "ts-syntactic-declarations-and-navigation",
+    "source_project": "typescript",
+    "category": "core",
+    "question": "A TypeScript 5.6 referenced library already emits declaration files. The team wants declaration generation under --noCheck to rely only on syntactic transformations and wants Go to Definition from a consuming project to cross the project boundary. Which two compiler options should be enabled? Answer emit-option|navigation-option using bare option names.",
+    "new": "isolateddeclarations|declarationmap",
+    "accepted": ["isolateddeclarations|declarationmap"],
+    "distractors": ["isolatedmodules|declarationmap", "isolateddeclarations|sourcemap"],
+    "support": [
+      "a project that conforms to `--isolatedDeclarations`",
+      "The generated declaration files will rely purely on quick syntactic transformations.",
+      "If you enable [`declarationMap`](/tsconfig#declarationMap), you'll be able to use editor features like \"Go to Definition\""
+    ],
+    "reads": [["typescript-5.6.md", null, null], ["project-references.md", null, null]]
+  },
+  {
+    "id": "ts-build-order-and-metadata",
+    "source_project": "typescript",
+    "category": "core",
+    "question": "With TypeScript 5.6, consumer references producer and both need rebuilding. The command is tsc -b consumer producer. Which of the two projects is built first, and what is the extension, including the dot, of the state file written for projects in a --build invocation? Answer project|extension.",
+    "new": "producer|.tsbuildinfo",
+    "accepted": ["producer|.tsbuildinfo"],
+    "distractors": ["consumer|.tsbuildinfo", "producer|.d.ts"],
+    "support": [
+      "always emits a `.tsbuildinfo` file for any project in a `--build` invocation",
+      "`tsc` will re-order them if needed so that dependencies are always built first."
+    ],
+    "reads": [["typescript-5.6.md", null, null], ["project-references.md", null, null]]
+  },
+  {
+    "id": "ts-solution-config-leaf-projects",
+    "source_project": "typescript",
+    "category": "core",
+    "question": "A top-level TypeScript solution tsconfig.json should name the leaf projects it orchestrates and avoid compiling source files a second time itself. Which top-level property names the leaf projects, and which property should the solution set to an empty array? Answer project-property|empty-property.",
+    "new": "references|files",
+    "accepted": ["references|files"],
+    "distractors": ["references|include", "extends|files", "references|exclude"],
+    "support": [
+      "simply has [`references`](/tsconfig#references) to all of your leaf-node projects",
+      "sets [`files`](/tsconfig#files) to an empty array"
+    ],
+    "reads": [["project-references.md", null, null], ["typescript-5.6.md", null, null]]
+  },
+  {
+    "id": "ts-rebuild-and-separate-parallel-state",
+    "source_project": "typescript",
+    "category": "adjacent",
+    "question": "A TypeScript 5.6 team wants tsc -b to treat all projects as out of date after a branch switch. Separately, when tsc --noCheck and tsc --noEmit run in parallel, the team wants to give them different paths for their saved build state. Which CLI flags do those two things? Answer rebuild-flag|state-path-flag, including the leading double hyphens.",
+    "new": "--force|--tsbuildinfofile",
+    "accepted": ["--force|--tsbuildinfofile"],
+    "distractors": ["--clean|--tsbuildinfofile", "--force|--outdir", "--dry|--tsbuildinfofile"],
+    "support": [
+      "[`--force`](/tsconfig#force): Act as if all projects are out of date",
+      "specify a separate `--tsBuildInfoFile` path if you're truly running them at the same time."
+    ],
+    "reads": [["project-references.md", 65, 102], ["project-references.md", 103, 139], ["typescript-5.6.md", 410, 424]]
+  },
+  {
+    "id": "ts-build-preview",
+    "source_project": "typescript",
+    "category": "control",
+    "question": "Which tsc -b flag previews the work it would perform without building anything? Answer only the CLI flag, including the leading double hyphens.",
+    "new": "--dry",
+    "accepted": ["--dry"],
+    "distractors": ["--verbose", "--clean", "--noemit"],
+    "support": ["`--dry`: Shows what would be done but doesn't actually build anything"],
+    "reads": [["project-references.md", 131, 139]]
+  }
+]

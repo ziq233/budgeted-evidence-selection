@@ -1,0 +1,18 @@
+[id=register source=corpus/dispatch-register.txt parent=- refs=-]
+Service register. Each entry is linked from the operating manual.
+
+[id=record0 source=corpus/dispatch-register.txt parent=register refs=-]
+Prerequisite ready at minute: 33. Express service lookup entry.
+
+[id=record1 source=corpus/dispatch-register.txt parent=register refs=-]
+Prerequisite ready at minute: 21. Express service lookup entry.
+
+[id=record2 source=corpus/dispatch-register.txt parent=register refs=-]
+Prerequisite ready at minute: 17. Express service lookup entry.
+
+[id=record3 source=corpus/dispatch-register.txt parent=register refs=-]
+Prerequisite ready at minute: 19. Express service lookup entry.
+
+[id=record4 source=corpus/dispatch-register.txt parent=register refs=-]
+Prerequisite ready at minute: 21. Express service lookup entry.
+

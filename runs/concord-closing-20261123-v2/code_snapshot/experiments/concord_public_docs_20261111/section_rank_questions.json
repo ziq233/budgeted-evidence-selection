@@ -1,0 +1,58 @@
+[
+  {
+    "id": "cargo-release-incremental-override", "source_project": "cargo", "category": "scope",
+    "question": "Outside CI, with no overrides, is incremental compilation enabled by default in Cargo's built-in `release` profile? Separately, what environment assignment forces incremental compilation on across all profiles? Return true or false, then VAR=value, joined with |.",
+    "reads": [["profiles.md", null, null], ["config.md", 667, 680]],
+    "new": "false|CARGO_INCREMENTAL=1",
+    "support": ["incremental = false\ncodegen-units = 16", "The `CARGO_INCREMENTAL` environment variable can be set to `1` to force enable"]
+  },
+  {
+    "id": "kubernetes-liveness-and-job-precedence", "source_project": "kubernetes", "category": "scope",
+    "question": "Under the Kubernetes `Liveness probe` section, what action follows sufficient probe failures: restarting the container or removing the Pod IP from matching EndpointSlices? Separately, which Job spec field takes precedence over backoffLimit? Return restart or remove-ip, then the field name without .spec., joined with |.",
+    "reads": [["pod-lifecycle.md", null, null], ["job.md", 762, 775]],
+    "new": "restart|activeDeadlineSeconds",
+    "support": ["the kubelet restarts that container.", "`.spec.activeDeadlineSeconds` takes precedence over its `.spec.backoffLimit`"]
+  },
+  {
+    "id": "actions-call-event-and-matrix-include", "source_project": "actions", "category": "scope",
+    "question": "For GitHub Actions' `workflow_call` event, does GITHUB_REF follow the caller workflow or identify the branch or tag that received dispatch? Separately, can matrix include add back a previously excluded combination? Return caller or dispatch-ref, then yes or no, joined with |.",
+    "reads": [["events-that-trigger-workflows.md", null, null], ["workflow-syntax.md", 1334, 1338]],
+    "new": "caller|yes",
+    "support": ["Same as the caller workflow | Not applicable | Same as the caller workflow | Same as the caller workflow", "This allows you to use `include` to add back combinations that were previously excluded."]
+  },
+  {
+    "id": "cargo-dev-incremental-override", "source_project": "cargo", "category": "scope",
+    "question": "Outside CI, with no overrides, is incremental compilation enabled by default in Cargo's built-in `dev` profile? Separately, what environment assignment forces incremental compilation off across all profiles? Return true or false, then VAR=value, joined with |.",
+    "reads": [["profiles.md", null, null], ["config.md", 667, 680]],
+    "new": "true|CARGO_INCREMENTAL=0",
+    "support": ["incremental = true\ncodegen-units = 256", "incremental compilation for all profiles, or `0` to disable it."]
+  },
+  {
+    "id": "kubernetes-readiness-and-job-precedence", "source_project": "kubernetes", "category": "scope",
+    "question": "Under the Kubernetes `Readiness probe` section, what action follows a failed probe: restarting the container or removing the Pod IP from matching EndpointSlices? Separately, which Job spec field takes precedence over backoffLimit? Return restart or remove-ip, then the field name without .spec., joined with |.",
+    "reads": [["pod-lifecycle.md", null, null], ["job.md", 762, 775]],
+    "new": "remove-ip|activeDeadlineSeconds",
+    "support": ["controller removes the Pod's IP address from the EndpointSlices", "`.spec.activeDeadlineSeconds` takes precedence over its `.spec.backoffLimit`"]
+  },
+  {
+    "id": "actions-dispatch-event-and-matrix-include", "source_project": "actions", "category": "scope",
+    "question": "For GitHub Actions' `workflow_dispatch` event, does GITHUB_REF follow the caller workflow or identify the branch or tag that received dispatch? Separately, can matrix include add back a previously excluded combination? Return caller or dispatch-ref, then yes or no, joined with |.",
+    "reads": [["events-that-trigger-workflows.md", null, null], ["workflow-syntax.md", 1334, 1338]],
+    "new": "dispatch-ref|yes",
+    "support": ["Branch or tag that received dispatch", "This allows you to use `include` to add back combinations that were previously excluded."]
+  },
+  {
+    "id": "actions-ref-variable-and-matrix-include", "source_project": "actions", "category": "ordinary",
+    "question": "Which predefined GITHUB_ environment variable names the run's source ref in the event tables? Separately, can matrix include add back a previously excluded combination? Return the variable name, then yes or no, joined with |.",
+    "reads": [["events-that-trigger-workflows.md", null, null], ["workflow-syntax.md", 1334, 1338]],
+    "new": "GITHUB_REF|yes",
+    "support": ["| `GITHUB_SHA` | `GITHUB_REF` |", "This allows you to use `include` to add back combinations that were previously excluded."]
+  },
+  {
+    "id": "cargo-max-compiler-processes-flag", "source_project": "cargo", "category": "control",
+    "question": "Which Cargo CLI option overrides the configured maximum number of compiler processes? Give only the option.",
+    "reads": [["profiles.md", 415, 435], ["config.md", 489, 499]],
+    "new": "--jobs",
+    "support": ["Can be overridden with the `--jobs` CLI option."]
+  }
+]

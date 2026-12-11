@@ -1,0 +1,116 @@
+[
+  {
+    "id": "kube-job-deadline-scope",
+    "source_project": "kubernetes",
+    "category": "object",
+    "question": "A Kubernetes Job has spec.activeDeadlineSeconds set to 100 and spec.template.spec.activeDeadlineSeconds set to 20. Which of these values limits the overall Job duration regardless of how many Pods are created? Give only the number of seconds.",
+    "new": "100",
+    "accepted": ["100"],
+    "distractors": ["20"],
+    "support": [
+      "`.spec.activeDeadlineSeconds` field of the Job",
+      "applies to the duration of the job, no matter how many Pods are created"
+    ],
+    "reads": [["job.md", 767, 771], ["job.md", 796, 797]]
+  },
+  {
+    "id": "kube-pod-container-readiness-scope",
+    "source_project": "kubernetes",
+    "category": "object",
+    "question": "Which built-in Kubernetes Pod condition type reports that all of the Pod's containers are ready, distinct from the condition for the Pod being able to serve requests? Give only the condition type.",
+    "new": "containersready",
+    "accepted": ["containersready"],
+    "distractors": ["ready", "podreadytostartcontainers"],
+    "support": [
+      "`ContainersReady`: all containers in the Pod are ready.",
+      "`Ready`: the Pod is able to serve requests"
+    ],
+    "reads": [["pod-lifecycle.md", 603, 615]]
+  },
+  {
+    "id": "kube-pod-prestop-extension",
+    "source_project": "kubernetes",
+    "category": "list_rule",
+    "question": "A Kubernetes Pod has a terminationGracePeriodSeconds of 12, and its preStop hook is still running when that grace period expires. How many additional seconds does the kubelet request in its one-off extension? Give only the number.",
+    "new": "2",
+    "accepted": ["2"],
+    "distractors": ["0", "12", "14", "30"],
+    "support": [
+      "If the `preStop` hook is still running after the grace period expires",
+      "a small, one-off grace period extension of 2 seconds."
+    ],
+    "reads": [["pod-lifecycle.md", 913, 924]]
+  },
+  {
+    "id": "kube-job-onfailure-retries",
+    "source_project": "kubernetes",
+    "category": "list_rule",
+    "question": "A Kubernetes Job has backoffLimit set to 6 and uses restartPolicy OnFailure. Its containers have accumulated exactly six retries, all in Pods whose phase is Pending or Running, and no Pod has entered Failed. Does the documented retry calculation consider the Job failed? Give only yes or no.",
+    "new": "yes",
+    "accepted": ["yes"],
+    "distractors": ["no"],
+    "support": [
+      "When using `restartPolicy = \"OnFailure\"`, the number of retries in all the",
+      "containers of Pods with `.status.phase` equal to `Pending` or `Running`.",
+      "If either of the calculations reaches the `.spec.backoffLimit`, the Job is"
+    ],
+    "reads": [["job.md", 520, 527]]
+  },
+  {
+    "id": "kube-pod-phase-display-note",
+    "source_project": "kubernetes",
+    "category": "table_rule",
+    "question": "A Kubernetes Pod is bound to a node, all its containers have been created, and at least one container is restarting. kubectl shows CrashLoopBackOff in its Status column. According to the Pod phase table and its note, what is the Pod API phase? Give only the phase name.",
+    "new": "running",
+    "accepted": ["running"],
+    "distractors": ["crashloopbackoff", "failed", "pending"],
+    "support": [
+      "`Running`   | The Pod has been bound to a node",
+      "or is in the process of starting or restarting.",
+      "a kubectl display field for user intuition, with the pod's `phase`"
+    ],
+    "reads": [["pod-lifecycle.md", 110, 127]]
+  },
+  {
+    "id": "kube-pod-condition-transition-timestamp",
+    "source_project": "kubernetes",
+    "category": "table_rule",
+    "question": "A Pod condition changed from True to False at 10:00 UTC and was checked again at 10:05 UTC without changing status. Which PodCondition field identifies the time its status changed? Give only the field name.",
+    "new": "lasttransitiontime",
+    "accepted": ["lasttransitiontime"],
+    "distractors": ["lastprobetime"],
+    "support": [
+      "`lastProbeTime`      | Timestamp of when the Pod condition was last probed.",
+      "`lastTransitionTime` | Timestamp for when the Pod last transitioned from one status to another."
+    ],
+    "reads": [["pod-lifecycle.md", 621, 628]]
+  },
+  {
+    "id": "kube-pod-readiness-field",
+    "source_project": "kubernetes",
+    "category": "lookup",
+    "question": "Which Pod spec field supplies the list of additional conditions for the kubelet to evaluate for Pod readiness? Give only the field name.",
+    "new": "readinessgates",
+    "accepted": ["readinessgates", "spec.readinessgates", ".spec.readinessgates"],
+    "distractors": ["schedulinggates", "conditions"],
+    "support": [
+      "set `readinessGates` in the Pod's `spec`",
+      "a list of additional conditions that the kubelet evaluates for Pod readiness."
+    ],
+    "reads": [["pod-lifecycle.md", 630, 636]]
+  },
+  {
+    "id": "kube-job-parallelism-default",
+    "source_project": "kubernetes",
+    "category": "lookup",
+    "question": "What is the documented default for a Kubernetes Job's spec.parallelism when it is omitted? Give only the number.",
+    "new": "1",
+    "accepted": ["1"],
+    "distractors": ["0"],
+    "support": [
+      "The requested parallelism (`.spec.parallelism`)",
+      "If it is unspecified, it defaults to 1."
+    ],
+    "reads": [["job.md", 263, 267]]
+  }
+]

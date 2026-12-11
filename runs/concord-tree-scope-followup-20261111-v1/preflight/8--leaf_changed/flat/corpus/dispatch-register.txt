@@ -1,0 +1,18 @@
+[id=register source=corpus/dispatch-register.txt parent=- refs=-]
+Service register. Each entry is linked from the operating manual.
+
+[id=record0 source=corpus/dispatch-register.txt parent=register refs=-]
+Requested quota: 28. Express service lookup entry.
+
+[id=record1 source=corpus/dispatch-register.txt parent=register refs=-]
+Requested quota: 30. Express service lookup entry.
+
+[id=record2 source=corpus/dispatch-register.txt parent=register refs=-]
+Requested quota: 29. Express service lookup entry.
+
+[id=record3 source=corpus/dispatch-register.txt parent=register refs=-]
+Requested quota: 16. Express service lookup entry.
+
+[id=record4 source=corpus/dispatch-register.txt parent=register refs=-]
+Requested quota: 41. Express service lookup entry.
+

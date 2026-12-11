@@ -1,0 +1,91 @@
+{
+  "project": "pytest",
+  "repository": "https://github.com/pytest-dev/pytest",
+  "scope": "Two complete, unmodified upstream files at each commit: the configuration/API reference and terminal-output guide. This is a scoped documentation search, not full-repository navigation.",
+  "versions": {
+    "old": {
+      "tag": "8.3.5",
+      "commit": "b55ab2aabb68c0ce94c3903139b062d0c2790152",
+      "annotated_tag_object": "fc0d5c652e9f30c85248a3f46405c34b7dd70a5d",
+      "tag_object_url": "https://api.github.com/repos/pytest-dev/pytest/git/tags/fc0d5c652e9f30c85248a3f46405c34b7dd70a5d",
+      "files": [
+        {
+          "path": "doc/en/reference/reference.rst",
+          "bytes": 67479,
+          "sha256": "7e63b56c78fe8fc2f2681d5e2b98dc473046ed9f437183b5c4cd15db9b9a6a73",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/b55ab2aabb68c0ce94c3903139b062d0c2790152/doc/en/reference/reference.rst"
+        },
+        {
+          "path": "doc/en/how-to/output.rst",
+          "bytes": 30436,
+          "sha256": "729c732faa03ec0ffb2f95845f42145730dede6dd9beab0b29ef21d00097f49c",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/b55ab2aabb68c0ce94c3903139b062d0c2790152/doc/en/how-to/output.rst"
+        }
+      ]
+    },
+    "new": {
+      "tag": "8.4.0",
+      "commit": "315b3ae798fe38264b3ab2312dced212c46f1e21",
+      "annotated_tag_object": "3c9b9d95a3d6e8c74c59fbd82fbb1356d91aa75d",
+      "tag_object_url": "https://api.github.com/repos/pytest-dev/pytest/git/tags/3c9b9d95a3d6e8c74c59fbd82fbb1356d91aa75d",
+      "files": [
+        {
+          "path": "doc/en/reference/reference.rst",
+          "bytes": 72249,
+          "sha256": "c262d5f7fc33adcc97418dbbda9db61f2535e8cc08da6e33c610e3802c7e6aac",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/315b3ae798fe38264b3ab2312dced212c46f1e21/doc/en/reference/reference.rst"
+        },
+        {
+          "path": "doc/en/how-to/output.rst",
+          "bytes": 30444,
+          "sha256": "59d207c6bcf0286b31f6d8c4654dc07e68154321df34393a76fd52d26deab935",
+          "url": "https://raw.githubusercontent.com/pytest-dev/pytest/315b3ae798fe38264b3ab2312dced212c46f1e21/doc/en/how-to/output.rst"
+        }
+      ]
+    }
+  },
+  "adjacency": {
+    "stable_definition": "Published X.Y.Z versions, sorted by earliest public PyPI file upload time.",
+    "pypi_index_url": "https://pypi.org/pypi/pytest/json",
+    "neighboring_registry_entries": [
+      {
+        "tag": "8.3.4",
+        "first_upload_utc": "2024-12-01T12:54:19.735286Z"
+      },
+      {
+        "tag": "8.3.5",
+        "first_upload_utc": "2025-03-02T12:54:52.069556Z"
+      },
+      {
+        "tag": "8.4.0",
+        "first_upload_utc": "2025-06-02T17:36:27.859751Z"
+      },
+      {
+        "tag": "8.4.1",
+        "first_upload_utc": "2025-06-18T05:48:03.955230Z"
+      }
+    ],
+    "changelog_url": "https://raw.githubusercontent.com/pytest-dev/pytest/315b3ae798fe38264b3ab2312dced212c46f1e21/doc/en/changelog.rst",
+    "changelog_sha256": "ff10abcae68eff9fbe82c292b850d5e6949aa0e4796d6e39098c3d61bfd83f64",
+    "consecutive_stable_headings": [
+      {
+        "heading": "pytest 8.4.0 (2025-06-02)",
+        "line": 34
+      },
+      {
+        "heading": "pytest 8.3.5 (2025-03-02)",
+        "line": 455
+      },
+      {
+        "heading": "pytest 8.3.4 (2024-12-01)",
+        "line": 496
+      }
+    ],
+    "independent_change_confirmation": {
+      "line": 107,
+      "issue": "https://github.com/pytest-dev/pytest/issues/13125"
+    }
+  },
+  "annotation": "Purposefully chosen paired questions on the same configuration section. Both get the same scripted historical read. No genuine user interaction or empirical task frequency is implied. Version tags, histories, changelog and labels are assessor sidecars outside old/ and new/.",
+  "license": "MIT; original project notice in LICENSE."
+}

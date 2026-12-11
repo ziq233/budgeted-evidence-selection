@@ -1,0 +1,103 @@
+[
+  {
+    "id": "redis-new-group-and-claim-cursor",
+    "source_project": "redis",
+    "category": "core",
+    "question": "A new Redis consumer group was created with XGROUP CREATE using `$` while the stream already contained entries. Separately, an existing group's XAUTOCLAIM recovery scan returns `0-0` as its next cursor. Should the new group receive any entries that were present when it was created, and has the existing group's current scan reached the end? Answer as two yes/no fields separated by `|`, in that order.",
+    "new": "no|yes",
+    "accepted": ["no|yes", "no | yes"],
+    "distractors": ["yes|yes", "no|no"],
+    "reads": [
+      ["streams.md", null, null],
+      ["xautoclaim.md", null, null]
+    ],
+    "support": [
+      "specifying `$` will have the effect of consuming only new messages",
+      "`0-0` ID to signal completion"
+    ]
+  },
+  {
+    "id": "redis-pending-start-boundary",
+    "source_project": "redis",
+    "category": "core",
+    "question": "A Redis stream has exactly two pending entries for consumer `worker`, IDs `20-0` and `30-0`. Both are idle longer than the claiming threshold. In independent trials from this same starting state, the worker uses `XREADGROUP` with `STREAMS jobs 20-0`, and a rescue consumer uses `XAUTOCLAIM` with start ID `20-0`. Which IDs are eligible in each trial? Reply as `read-ids|claim-ids`, comma-separating multiple IDs in increasing order within a field. Neither command specifies COUNT.",
+    "new": "30-0|20-0,30-0",
+    "accepted": ["30-0|20-0,30-0", "30-0 | 20-0,30-0", "30-0|20-0, 30-0", "30-0 | 20-0, 30-0"],
+    "distractors": ["20-0,30-0|20-0,30-0", "30-0|30-0"],
+    "reads": [
+      ["xreadgroup.md", null, null],
+      ["xautoclaim.md", null, null]
+    ],
+    "support": [
+      "IDs greater than the one provided",
+      "an equal or greater ID than `start`"
+    ]
+  },
+  {
+    "id": "redis-scan-and-return-bounds",
+    "source_project": "redis",
+    "category": "core",
+    "question": "A Redis worker compares `XAUTOCLAIM COUNT 4` on one stream with a separate `XREADGROUP COUNT 4` read for new entries across three streams that have plenty of entries. No other reply caps are set. What are the maximum number of pending entries the first call scans and the maximum total number of entries the second call returns? Give only two integers as `scanned|returned`.",
+    "new": "40|12",
+    "accepted": ["40|12", "40 | 12"],
+    "distractors": ["4|4", "4|12", "40|4"],
+    "reads": [
+      ["xautoclaim.md", null, null],
+      ["xreadgroup.md", null, null]
+    ],
+    "support": [
+      "multiplying `count`'s value by 10",
+      "up to `N * C` entries"
+    ]
+  },
+  {
+    "id": "redis-app-fanout-and-worker-restart",
+    "source_project": "redis",
+    "category": "core",
+    "question": "A Redis stream feeds a billing app and an analytics app. Every new entry must go to both apps, and the two workers within each app must share the work as consumers in a group. How many groups should be created? After one worker restarts using the same consumer name, which `XREADGROUP STREAMS` ID should it use first to replay its own pending deliveries, `0` or `>`? Give only `group-count|id`.",
+    "new": "2|0",
+    "accepted": ["2|0", "2 | 0"],
+    "distractors": ["1|0", "2|>", "4|0"],
+    "reads": [
+      ["streams.md", null, null],
+      ["xreadgroup.md", null, null]
+    ],
+    "support": [
+      "each entry is delivered to all the stream's consumer groups",
+      "`XREADGROUP` initially an ID of 0"
+    ]
+  },
+  {
+    "id": "redis-deleted-entry-recovery",
+    "source_project": "redis",
+    "category": "adjacent",
+    "question": "On Redis 7.0 or later, a worker received an entry and has not acknowledged it. Someone deletes the entry with XDEL. Before any cleanup of the pending entry, the worker rereads its pending history with XREADGROUP. Later XAUTOCLAIM scans that same ID. What payload does the first read show (`null` or `original`), and what does the later scan do with the ID in the Pending Entries List (`keep` or `remove`)? Reply with the two fields separated by `|`.",
+    "new": "null|remove",
+    "accepted": ["null|remove", "null | remove"],
+    "distractors": ["original|keep", "null|keep"],
+    "reads": [
+      ["xreadgroup.md", 210, 235],
+      ["xreadgroup.md", 338, 369],
+      ["xautoclaim.md", 79, 106]
+    ],
+    "support": [
+      "a null value in place of their respective data",
+      "deletes it from the PEL"
+    ]
+  },
+  {
+    "id": "redis-claim-default-count",
+    "source_project": "redis",
+    "category": "control",
+    "question": "What is the default COUNT when XAUTOCLAIM is called without that option? Give only the integer.",
+    "new": "100",
+    "accepted": ["100"],
+    "distractors": ["10", "1000"],
+    "reads": [
+      ["xautoclaim.md", 140, 149]
+    ],
+    "support": [
+      "Defaults to 100"
+    ]
+  }
+]

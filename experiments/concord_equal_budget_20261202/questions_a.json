@@ -1,0 +1,213 @@
+[
+  {
+    "id": "cargo-custom-profile-stripping",
+    "project": "cargo",
+    "source": "runs/concord-real-ownership-20261111-sources/cargo/profiles.md",
+    "question": "Which required key names the parent of a custom Cargo profile? Which string value of the strip setting in Cargo is equivalent to the boolean true? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "inherits",
+        "spans": [
+          [
+            527,
+            528
+          ]
+        ],
+        "heading": "Custom profiles"
+      },
+      {
+        "answer": "symbols",
+        "aliases": [
+          "\"symbols\""
+        ],
+        "spans": [
+          [
+            125,
+            125
+          ]
+        ],
+        "heading": "strip"
+      }
+    ]
+  },
+  {
+    "id": "cargo-link-time-build-override",
+    "project": "cargo",
+    "source": "runs/concord-real-ownership-20261111-sources/cargo/profiles.md",
+    "question": "Which string value of the Cargo profile setting lto disables link-time optimization entirely? Which bare Cargo subtable name overrides profile settings for build scripts, procedural macros, and their dependencies? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "off",
+        "aliases": [
+          "\"off\""
+        ],
+        "spans": [
+          [
+            179,
+            179
+          ]
+        ],
+        "heading": "lto"
+      },
+      {
+        "answer": "build-override",
+        "spans": [
+          [
+            612,
+            613
+          ],
+          [
+            633,
+            634
+          ],
+          [
+            497,
+            503
+          ]
+        ],
+        "heading": "Overrides"
+      }
+    ]
+  },
+  {
+    "id": "cobra-version-format-error-prefix",
+    "project": "cobra",
+    "source": "runs/concord-preserve-response-20261113-sources/part-b/cobra/user-guide.md",
+    "question": "Which Cobra method sets the template used to print the application version? Which Cobra method changes the prefix printed for a non-nil command error? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "SetVersionTemplate",
+        "aliases": [
+          "SetVersionTemplate()",
+          "cmd.SetVersionTemplate",
+          "cmd.SetVersionTemplate()",
+          "SetVersionTemplate(s string)",
+          "cmd.SetVersionTemplate(s string)"
+        ],
+        "spans": [
+          [
+            608,
+            609
+          ],
+          [
+            611,
+            612
+          ]
+        ],
+        "heading": "Version Flag"
+      },
+      {
+        "answer": "SetErrPrefix",
+        "aliases": [
+          "SetErrPrefix()",
+          "cmd.SetErrPrefix",
+          "cmd.SetErrPrefix()",
+          "SetErrPrefix(s string)",
+          "cmd.SetErrPrefix(s string)"
+        ],
+        "spans": [
+          [
+            618,
+            618
+          ]
+        ],
+        "heading": "Error Message Prefix"
+      }
+    ]
+  },
+  {
+    "id": "cobra-inherited-hooks-suggestion-names",
+    "project": "cobra",
+    "source": "runs/concord-preserve-response-20261113-sources/part-b/cobra/user-guide.md",
+    "question": "Which global variable enables execution of all parent commands’ persistent hooks in Cobra? Which Cobra command attribute explicitly lists input names for which that command should be suggested? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "EnableTraverseRunHooks",
+        "aliases": [
+          "cobra.EnableTraverseRunHooks"
+        ],
+        "spans": [
+          [
+            707,
+            707
+          ]
+        ],
+        "heading": "PreRun and PostRun Hooks"
+      },
+      {
+        "answer": "SuggestFor",
+        "aliases": [
+          "Command.SuggestFor",
+          "cobra.Command.SuggestFor"
+        ],
+        "spans": [
+          [
+            737,
+            737
+          ]
+        ],
+        "heading": "Suggestions when \"unknown command\" happens"
+      }
+    ]
+  },
+  {
+    "id": "compose-default-name-and-ipam-allocation",
+    "project": "compose",
+    "source": "runs/concord-real-ownership-20261111-sources/compose/networks.md",
+    "question": "Which custom name does the Compose manual give the default network in its customization example? Which IPAM configuration key in Compose specifies the range from which container IP addresses are allocated? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "a_network",
+        "spans": [
+          [
+            91,
+            93
+          ]
+        ],
+        "heading": "The default network"
+      },
+      {
+        "answer": "ip_range",
+        "spans": [
+          [
+            201,
+            201
+          ]
+        ],
+        "heading": "`ipam`"
+      }
+    ]
+  },
+  {
+    "id": "compose-shared-service-and-network-label",
+    "project": "compose",
+    "source": "runs/concord-real-ownership-20261111-sources/compose/networks.md",
+    "question": "In the advanced Compose networking example, which service can communicate with both the proxy and the database? Which automatically assigned Docker Compose label identifies the network itself? Return the two values in order, separated by |.",
+    "facts": [
+      {
+        "answer": "app",
+        "spans": [
+          [
+            64,
+            64
+          ],
+          [
+            39,
+            51
+          ]
+        ],
+        "heading": "Advanced example"
+      },
+      {
+        "answer": "com.docker.compose.network",
+        "spans": [
+          [
+            253,
+            253
+          ]
+        ],
+        "heading": "`labels`"
+      }
+    ]
+  }
+]

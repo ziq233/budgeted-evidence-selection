@@ -1,0 +1,90 @@
+[
+  {
+    "id": "actions-continue-on-error-scope",
+    "source_project": "actions",
+    "category": "object",
+    "question": "In GitHub Actions, a step fails with jobs.<job_id>.steps[*].continue-on-error set to true. Which containing unit does that setting directly allow to pass despite the step failure? Answer only job or workflow-run.",
+    "new": "job",
+    "accepted": ["job", "the job"],
+    "distractors": ["workflow-run", "workflow run", "workflow"],
+    "reads": [["workflow-syntax.md", 1066, 1069], ["workflow-syntax.md", 1348, 1353]],
+    "support": ["## `jobs.<job_id>.steps[*].continue-on-error`", "Prevents a job from failing when a step fails"]
+  },
+  {
+    "id": "actions-reusable-with-context",
+    "source_project": "actions",
+    "category": "object",
+    "question": "A GitHub Actions job calls a reusable workflow and passes package_name using job-level with. Which expression context in the called workflow directly contains that input? Give only the context name.",
+    "new": "inputs",
+    "accepted": ["inputs"],
+    "distractors": ["env", "input_package_name", "github"],
+    "reads": [["workflow-syntax.md", 1562, 1569]],
+    "support": ["## `jobs.<job_id>.with`", "reference the inputs by using the `inputs` context"]
+  },
+  {
+    "id": "actions-merge-group-reinclude",
+    "source_project": "actions",
+    "category": "list_rule",
+    "question": "A GitHub Actions merge_group workflow has branches patterns releases/**, !releases/**-alpha, and releases/v2-alpha, in that order. Does the branch filter include a checks_requested merge group targeting releases/v2-alpha? Answer only yes or no.",
+    "new": "yes",
+    "accepted": ["yes"],
+    "distractors": ["no"],
+    "reads": [["workflow-syntax.md", 121, 132]],
+    "support": ["after a positive match will exclude", "after a negative match will include the branch again"]
+  },
+  {
+    "id": "actions-dispatch-property-limit",
+    "source_project": "actions",
+    "category": "list_rule",
+    "question": "An otherwise valid GitHub Actions repository_dispatch request has a 200-character client_payload with 11 top-level properties. Does this payload meet the documented client_payload limits? Answer only yes or no.",
+    "new": "no",
+    "accepted": ["no"],
+    "distractors": ["yes"],
+    "reads": [["events-that-trigger-workflows.md", 953, 956]],
+    "support": ["top-level properties in `client_payload` is 10", "65,535 characters"]
+  },
+  {
+    "id": "actions-draft-prerelease",
+    "source_project": "actions",
+    "category": "table_rule",
+    "question": "A GitHub Actions workflow listens for the release event with only the prereleased activity type. A pre-release is published from a draft release. Does the prereleased activity type trigger the workflow for this publication? Answer only yes or no.",
+    "new": "no",
+    "accepted": ["no"],
+    "distractors": ["yes"],
+    "reads": [["events-that-trigger-workflows.md", 881, 891]],
+    "support": ["#release) | - `published`", "will not trigger for pre-releases published from draft releases"]
+  },
+  {
+    "id": "actions-merged-pr-ref",
+    "source_project": "actions",
+    "category": "table_rule",
+    "question": "A GitHub Actions workflow is triggered by pull_request with activity type closed because the PR was merged. Does GITHUB_REF identify the synthetic pull-request merge ref or the branch the PR was merged into? Answer only pull-request-merge-ref or target-branch.",
+    "new": "target-branch",
+    "accepted": ["target-branch", "target branch", "base-branch", "base branch"],
+    "distractors": ["pull-request-merge-ref", "pull request merge ref", "refs/pull/pull_request_number/merge"],
+    "reads": [["events-that-trigger-workflows.md", 458, 470]],
+    "support": ["#pull_request) |", "PR merge branch `refs/pull/PULL_REQUEST_NUMBER/merge`", "branch it was merged into"]
+  },
+  {
+    "id": "actions-workflow-directory",
+    "source_project": "actions",
+    "category": "lookup",
+    "question": "In GitHub Actions, what repository-relative directory must contain workflow YAML files? Give only the directory path.",
+    "new": ".github/workflows",
+    "accepted": [".github/workflows", ".github/workflows/", "./.github/workflows"],
+    "distractors": [],
+    "reads": [["workflow-syntax.md", 25, 30]],
+    "support": ["`.github/workflows` directory"]
+  },
+  {
+    "id": "actions-matrix-job-limit",
+    "source_project": "actions",
+    "category": "lookup",
+    "question": "What is the maximum number of jobs a single strategy matrix can generate in one GitHub Actions workflow run? Give only the integer.",
+    "new": "256",
+    "accepted": ["256"],
+    "distractors": [],
+    "reads": [["workflow-syntax.md", 1241, 1246]],
+    "support": ["maximum of 256 jobs"]
+  }
+]

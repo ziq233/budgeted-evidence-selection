@@ -1,0 +1,84 @@
+[
+  {
+    "id": "poetry-sync-reproducible-lock-install",
+    "source_project": "poetry",
+    "category": "list_rule",
+    "question": "Which Poetry command does the install-versus-update guidance recommend for a reproducible installation that also removes packages absent from the lock file? Give only the command.",
+    "new": "poetry sync",
+    "accepted": ["poetry sync", "sync"],
+    "distractors": ["poetry install", "install", "poetry update", "update"],
+    "support": [
+      "For reproducible installs, prefer `poetry sync`,",
+      "which also removes packages that are not in the lock file."
+    ],
+    "reads": [["cli.md", 500, 502]],
+    "probe": ["cli.md", 502, 506]
+  },
+  {
+    "id": "poetry-publish-repository-configuration",
+    "source_project": "poetry",
+    "category": "list_rule",
+    "question": "You are passing an existing named repository to `poetry publish --repository`. Which Poetry subcommand does that option's documentation say sets the repository name? Give only the subcommand.",
+    "new": "config",
+    "accepted": ["config", "poetry config"],
+    "distractors": ["source add", "poetry source add", "publish"],
+    "support": [
+      "`--repository (-r)`: The repository to register the package to",
+      "Should match a repository name set by the [`config`](#config) command."
+    ],
+    "reads": [["cli.md", 760, 761]],
+    "probe": ["cli.md", 754, 760]
+  },
+  {
+    "id": "poetry-run-wrong-dotted-module-exception",
+    "source_project": "poetry",
+    "category": "list_rule",
+    "question": "The `poetry run` console-script troubleshooting notes distinguish a dotted path that does not match the project's package layout from a missing callable. Which exception do they list for the wrong package or module name? Give only the exception class.",
+    "new": "modulenotfounderror",
+    "accepted": ["modulenotfounderror"],
+    "distractors": ["attributeerror", "importerror", "command not found"],
+    "support": [
+      "**`ModuleNotFoundError`**: the dotted path on the right-hand side does not match",
+      "your package layout (wrong package/module name, or the package is not installed)."
+    ],
+    "reads": [["cli.md", 943, 947]],
+    "probe": ["cli.md", 946, 951]
+  },
+  {
+    "id": "poetry-scripts-example-module-path",
+    "source_project": "poetry",
+    "category": "list_rule",
+    "question": "In the Poetry pyproject reference, what example file path illustrates the package and module components of `package.module:function` in a console-script entry? Give only the file path.",
+    "new": "my_package/console.py",
+    "accepted": ["my_package/console.py", "./my_package/console.py"],
+    "distractors": ["my_package.py", "console.py", "my_package/__init__.py"],
+    "support": [
+      "`package` / `module` are import paths (directories and `.py` files under your",
+      "project, typically matching a layout like `my_package/console.py`)"
+    ],
+    "reads": [["pyproject.md", 285, 290]],
+    "probe": ["pyproject.md", 282, 288]
+  },
+  {
+    "id": "poetry-build-default-output-directory",
+    "source_project": "poetry",
+    "category": "lookup",
+    "question": "What is the default build-artifact output directory of `poetry build`? Give only the directory name.",
+    "new": "dist",
+    "accepted": ["dist", "dist/", "./dist", "./dist/"],
+    "distractors": ["build", "build/", "src", "src/"],
+    "support": ["`--output (-o)`: Set output directory for build artifacts. Default is `dist`."],
+    "reads": [["cli.md", 220, 226]]
+  },
+  {
+    "id": "poetry-pep517-build-backend",
+    "source_project": "poetry",
+    "category": "lookup",
+    "question": "What `build-backend` value does the Poetry pyproject reference show in its Poetry and PEP-517 example? Give only the value.",
+    "new": "poetry.core.masonry.api",
+    "accepted": ["poetry.core.masonry.api"],
+    "distractors": ["poetry.masonry.api", "setuptools.build_meta"],
+    "support": ["build-backend = \"poetry.core.masonry.api\""],
+    "reads": [["pyproject.md", 1057, 1061]]
+  }
+]
